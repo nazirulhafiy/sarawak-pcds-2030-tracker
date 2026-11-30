@@ -3,6 +3,42 @@ import { localizeSectors } from "./localization.js";
 
 const updateDefinitions = [
   {
+    date: "2026-11-30",
+    projectName: "One-Stop Early Intervention Centre (OSEIC) Miri",
+    description: {
+      en: "Utusan Borneo and Borneo Post reported the soft opening of OSEIC Miri on 24 November 2026, with capacity for 107 children and 102 already registered. The operations milestone is marked complete and the card status moves to Operational.",
+      ms: "Utusan Borneo dan Borneo Post melaporkan pembukaan awal OSEIC Miri pada 24 November 2026, dengan kapasiti 107 kanak-kanak dan 102 sudah berdaftar. Pencapaian operasi ditandai selesai dan status kad beralih kepada Beroperasi.",
+    },
+    sourceUrl: "https://www.utusanborneo.com.my/2026/11/24/perkhidmatan-intervensi-awal-untuk-kanak-kanak-berkeperluan-khas-diperluas-fatimah",
+  },
+  {
+    date: "2026-11-30",
+    projectName: "Sarawak Artificial Intelligence Centre (SAIC)",
+    description: {
+      en: "IBM ASEAN and Borneo Post reported that SAIC and IBM signed a memorandum of understanding on 6 October 2026 to establish the Sarawak Quantum Safe Centre. The AI Blueprint publication milestone stays open. The centre is not treated as launched.",
+      ms: "IBM ASEAN dan Borneo Post melaporkan SAIC dan IBM menandatangani memorandum persefahaman pada 6 Oktober 2026 untuk menubuhkan Sarawak Quantum Safe Centre. Pencapaian penerbitan Pelan Induk AI kekal terbuka. Pusat itu tidak dianggap telah dilancarkan.",
+    },
+    sourceUrl: "https://asean.newsroom.ibm.com/Sarawak-AI-Centre-and-IBM-to-Establish-Quantum-Safe-Centre",
+  },
+  {
+    date: "2026-11-30",
+    projectName: "Tanjung Embang Deep-Sea Port",
+    description: {
+      en: "DayakDaily reported that the Sarawak Planning Authority approved the Tanjung Embang Special Area Plan on 26 August 2026, covering the deep-sea port within the aerotropolis. Physical works in 2027 and operations in 2032 stay open. The Oct 21 coordinating task force stays on the Kuching Low-Carbon Hub card.",
+      ms: "DayakDaily melaporkan Pihak Berkuasa Perancang Sarawak meluluskan Rancangan Kawasan Khas Tanjung Embang pada 26 Ogos 2026, merangkumi pelabuhan laut dalam dalam aerotropolis. Kerja fizikal 2027 dan operasi 2032 kekal terbuka. Pasukan petugas 21 Oktober kekal pada kad Kuching Low-Carbon Hub.",
+    },
+    sourceUrl: "https://dayakdaily.com/tanjung-embang-the-aerotropolis-that-could-redraw-sarawaks-economic-geography/",
+  },
+  {
+    date: "2026-11-30",
+    projectName: "KUTS — Kuching Urban Transportation System",
+    description: {
+      en: "Malay Mail and DayakDaily reported Premier statements targeting ART pilot service on the Rembus–Northbank route by end-December or early January. The open fourth-quarter 2026 pilot milestone stays incomplete.",
+      ms: "Malay Mail dan DayakDaily melaporkan kenyataan Premier yang menyasarkan perkhidmatan rintis ART di laluan Rembus–Northbank menjelang hujung Disember atau awal Januari. Pencapaian rintis terbuka suku keempat 2026 kekal belum selesai.",
+    },
+    sourceUrl: "https://dayakdaily.com/hydrogen-powered-art-service-between-samarahan-kuching-expected-by-early-january-says-premier/",
+  },
+  {
     date: "2026-11-23",
     projectName: "Miri Port Kuala Baram Capital Dredging",
     description: {
