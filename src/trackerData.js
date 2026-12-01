@@ -1,5 +1,5 @@
 // ─── DATA ───────────────────────────────────────────────────────────────────
-export const LAST_UPDATED = "2026-11-23";
+export const LAST_UPDATED = "2026-11-30";
 
 const PCDS_SUMMARY = {
   name: "PCDS 2030 — Overarching Framework",
@@ -554,24 +554,25 @@ export const SECTORS = [
       {
         name: "One-Stop Early Intervention Centre (OSEIC) Miri",
         displayName: "OSEIC Miri",
-        status: "In Progress",
-        statusColor: "#d97706",
+        status: "Operational",
+        statusColor: "#16a34a",
         lead: "Sarawak Government",
         value: "RM5.743 million",
         summary:
-          "OSEIC Miri is an early-intervention centre in Tudan for children under seven with special needs. Supported by RM5.743 million in government development grants, it will provide diagnosis, assessment and tailored intervention closer to families in northern Sarawak.",
+          "OSEIC Miri is an early-intervention centre in Tudan for children under seven with special needs. Supported by RM5.743 million in government development grants, it soft-opened on 24 November 2026 with capacity for 107 children and 102 already registered for assessment, intervention and therapy.",
         milestones: [
           { date: "2024", text: "RM3.047 million development grant was approved", done: true },
           { date: "2025", text: "Further RM2.696 million grant was approved", done: true },
           { date: "2026-04-30", text: "Project progress was assessed at the Tudan site", done: true },
-          { date: "2026-11", text: "Centre begins operations", done: false },
+          { date: "2026-11-24", text: "Centre begins operations", done: true },
         ],
         sources: [
           { label: "UKAS - OSEIC Miri progress, grants and services (Apr 2026)", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/39533" },
           { label: "Borneo Post - Tudan centre targets 2026 opening (May 2026)", url: "https://www.theborneopost.com/2026/05/01/oseic-miri-homeless-transit-centres-on-track-for-2026-rollout/" },
           { label: "Borneo Post — OSEIC Miri operations in 2027 (Jul 2026)", url: "https://www.theborneopost.com/2026/07/19/oseic-helps-over-500-kids-progress-to-formal-education/" },
           { label: "DayakDaily — OSEIC Miri scheduled to open in November 2026 (Nov 2026)", url: "https://dayakdaily.com/swak-to-expand-early-intervention-services-for-miri-children-with-special-needs-this-month/" },
-          { label: "Sarawak Tribune — Miri centre scheduled to begin operations in November 2026 (Nov 2026)", url: "https://www.sarawaktribune.com/over-3000-children-enrolled-in-sedidik-centres/" },
+          { label: "Utusan Borneo — OSEIC Miri soft opening (Nov 2026)", url: "https://www.utusanborneo.com.my/2026/11/24/perkhidmatan-intervensi-awal-untuk-kanak-kanak-berkeperluan-khas-diperluas-fatimah" },
+          { label: "Borneo Post — OSEIC Miri soft opening and 102 registered (Nov 2026)", url: "https://www.theborneopost.com/2026/11/25/sarawak-eyes-more-early-intervention-centres-by-2030/" },
         ],
       },
       {
@@ -650,6 +651,7 @@ export const SECTORS = [
           { date: "2025-10-24", text: "CEO publicly identified and IDECS prototypes shown", done: true },
           { date: "2026", text: "RM5 million allocated for SAIC operations", done: true },
           { date: "2026-07-27", text: "SAIC and SCSDU kicked off the AI Blueprint", done: true },
+          { date: "2026-10-06", text: "SAIC and IBM signed MoU to establish Sarawak Quantum Safe Centre", done: true },
           { date: "TBD", text: "Publication of the Sarawak AI Blueprint", done: false },
         ],
         sources: [
@@ -659,6 +661,8 @@ export const SECTORS = [
           { label: "Office of the Premier / UKAS — SAIC CEO and IDECS prototypes (Oct 2025)", url: "https://premierdept.sarawak.gov.my/web/subpage/news_view/27209/UKAS" },
           { label: "SDEC — SBC and SAIC Sdn Bhd MoU (Nov 2025)", url: "https://sdec.com.my/web/2025/11/03/sarawaks-startup-village-lights-up-idecs25-turning-ideas-into-impact/" },
           { label: "UKAS — Sarawak AI Blueprint kick-off (Jul 2026)", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/45255" },
+          { label: "IBM ASEAN — SAIC and IBM plan Sarawak Quantum Safe Centre (Oct 2026)", url: "https://asean.newsroom.ibm.com/Sarawak-AI-Centre-and-IBM-to-Establish-Quantum-Safe-Centre" },
+          { label: "Borneo Post — SAIC and IBM MoU for Quantum Safe Centre (Oct 2026)", url: "https://www.theborneopost.com/2026/10/07/saic-ibm-malaysia-join-forces-to-establish-sarawak-quantum-safe-centre/" },
         ],
       },
     ],
@@ -1240,6 +1244,8 @@ export const SECTORS = [
           { label: "Ministry of Transport Sarawak — Sungai Kuap ART bridge girder (Sep 2026)", url: "https://mot.sarawak.gov.my/web/subpage/news_view/960" },
           { label: "UKAS — KUTS Phase 1 progress (Oct 2026)", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/51243" },
           { label: "DayakDaily — ART pilot by end-2026; Phase 1 at 49 percent (Oct 2026)", url: "https://dayakdaily.com/kuching-art-pilot-run-targeted-by-end-2026-as-kuts-phase-1-hits-49-pct-progress/" },
+          { label: "Malay Mail — ART pilot end-2026 Rembus–Northbank (Nov 2026)", url: "https://www.malaymail.com/news/malaysia/2026/11/12/sarawak-targets-year-end-pilot-launch-for-art-service-on-rembus-northbank-route-says-abang-johari/243008" },
+          { label: "DayakDaily — ART end-Dec or early Jan Rembus–NorthBank (Nov 2026)", url: "https://dayakdaily.com/hydrogen-powered-art-service-between-samarahan-kuching-expected-by-early-january-says-premier/" },
         ],
       },
       {
@@ -1303,6 +1309,7 @@ export const SECTORS = [
           { date: "2025-04-20", text: "Port master-plan design reached its final stage", done: true },
           { date: "2025-05-28", text: "Technical and economic feasibility study was under way", done: true },
           { date: "2026-05-12", text: "Port and gas-terminal schedule announced", done: true },
+          { date: "2026-08-26", text: "SPA approved Tanjung Embang Special Area Plan covering the deep-sea port", done: true },
           { date: "2027", text: "Physical and infrastructure works begin", done: false },
           { date: "2032", text: "Port and gas-terminal operations begin", done: false },
         ],
@@ -1315,6 +1322,7 @@ export const SECTORS = [
           { label: "UKAS - Integrated Tanjung Embang master plan (May 2026)", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/41055" },
           { label: "The Star - Technology-led port development scope (Jul 2026)", url: "https://www.thestar.com.my/news/nation/2026/07/08/tanjung-embang-deep-sea-port-to-anchor-sarawak039s-transformation-beyond-2030" },
           { label: "UKAS — KLCH physical works expected from 2027; names deep-sea port (May 2026)", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/41089" },
+          { label: "DayakDaily — SPA approved Tanjung Embang Special Area Plan covering deep-sea port (Nov 2026)", url: "https://dayakdaily.com/tanjung-embang-the-aerotropolis-that-could-redraw-sarawaks-economic-geography/" },
         ],
       },
     ],
