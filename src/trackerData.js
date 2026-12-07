@@ -1,5 +1,5 @@
 // ─── DATA ───────────────────────────────────────────────────────────────────
-export const LAST_UPDATED = "2026-11-30";
+export const LAST_UPDATED = "2026-12-07";
 
 const PCDS_SUMMARY = {
   name: "PCDS 2030 — Overarching Framework",
@@ -886,8 +886,8 @@ export const SECTORS = [
           { date: "2026-10-05", text: "Sejingkat Bridge opens to public", done: true },
           { date: "2026-10-30", text: "Batang Paloh Bridge opens to public", done: true },
           { date: "2026-10-31", text: "Batang Lupar 2 Bridge opens to public", done: true },
+          { date: "2026-12-06", text: "Batang Saribas 2 Bridge opens to public", done: true },
           { date: "2026-12", text: "Sungai Limbang Bridge opens to public", done: false },
-          { date: "2026-12-05", text: "Batang Saribas 2 Bridge opens to public", done: false },
           { date: "2027-Q4", text: "Rambungan Bridge opens to public", done: false },
           { date: "2027-12", text: "Batang Samarahan 2 Bridge opens to public", done: false },
           { date: "TBD", text: "Sungai Lingga Bridge opens to public", done: false },
@@ -907,7 +907,7 @@ export const SECTORS = [
           { label: "Borneo Post — Premier officiates Sejingkat Bridge; 15th of 22 (Nov 2026)", url: "https://www.theborneopost.com/2026/11/21/sarawaks-bridge-network-to-boost-coastal-connectivity-economic-opportunities/" },
           { label: "DayakDaily — Batang Paloh Bridge opens to traffic (Oct 2026)", url: "https://dayakdaily.com/rm298-98-mln-batang-paloh-bridge-opens-links-mukah-to-tanjung-manis/" },
           { label: "UKAS — Batang Lupar 2 opened to the public (Oct 2026)", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/52144" },
-          { label: "Borneo Post — Batang Saribas 2 set to open 5 Dec (Oct 2026)", url: "https://www.theborneopost.com/2026/10/17/premier-batang-saribas-2-bridge-set-to-open-this-dec-5/" },
+          { label: "DayakDaily — Batang Saribas 2 Bridge opens to public; JKR soft launch (Dec 2026)", url: "https://dayakdaily.com/rm385-million-batang-saribas-2-bridge-opens-to-public/" },
           { label: "UKAS — Limbang Dec public opening; Lupar 2 and Saribas 2 schedules (Oct 2026)", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/51425" },
           { label: "DayakDaily — Batang Rambungan Bridge Q4 2027 completion (Sep 2026)", url: "https://dayakdaily.com/batang-rambungan-bridge-project-to-complete-by-q4-2027/" },
           { label: "UKAS — Jambatan Rambungan Dijangka Siap Suku Keempat 2027 (Sep 2026)", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/49466" },
@@ -1283,7 +1283,9 @@ export const SECTORS = [
           { date: "2025-05-21", text: "Feasibility-study consultants appointed", done: true },
           { date: "2026-05-18", text: "Site-verification and feasibility study completed", done: true },
           { date: "2026-05-26", text: "Airport Development Request was submitted to federal Ministry of Transport", done: true },
+          { date: "2026-12-06", text: "Land acquisition for the airport site was gazetted", done: true },
           { date: "TBD", text: "Federal authorities approve Airport Development Request", done: false },
+          { date: "2027", text: "Land acquisition compensation payments begin", done: false },
           { date: "2027", text: "Physical construction of the airport begins", done: false },
         ],
         sources: [
@@ -1295,6 +1297,7 @@ export const SECTORS = [
           { label: "UKAS — KLCH physical works expected from 2027; names NKIA (May 2026)", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/41089" },
           { label: "Borneo Post — Airport Development Request submitted (Oct 2026)", url: "https://www.theborneopost.com/2026/10/20/state-air-passenger-movements-rise-3-61pct-in-q3/" },
           { label: "Utusan Borneo — Kapasiti penumpang Miri dan ADR Kuching baharu (Oct 2026)", url: "https://www.utusanborneo.com.my/2026/10/19/kapasiti-penumpang-lapangan-terbang-miri-dijangka-meningkat-kepada-empat-juta-setahun" },
+          { label: "Free Malaysia Today — Land acquisition gazetted; compensation expected next year (Dec 2026)", url: "https://www.freemalaysiatoday.com/category/nation/2026/12/06/land-acquisition-for-new-sarawak-airport-to-begin-next-year" },
         ],
       },
       {
