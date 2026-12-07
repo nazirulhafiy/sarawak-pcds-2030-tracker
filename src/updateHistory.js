@@ -3,6 +3,24 @@ import { localizeSectors } from "./localization.js";
 
 const updateDefinitions = [
   {
+    date: "2026-12-07",
+    projectName: "Coastal Road Network and Second Trunk Road (CSTR)",
+    description: {
+      en: "DayakDaily, citing a Sarawak JKR press release, reported that Batang Saribas 2 Bridge opened to the public on 6 December 2026 after a soft launch by Deputy Premier Douglas Uggah. The bridge is Package A4 under the Second Trunk Road. Open Limbang, Rambungan, Samarahan 2 and Lingga milestones stay incomplete.",
+      ms: "DayakDaily, merujuk kenyataan media JKR Sarawak, melaporkan Jambatan Batang Saribas 2 dibuka kepada orang awam pada 6 Disember 2026 selepas pelancaran lembut oleh Timbalan Premier Douglas Uggah. Jambatan itu ialah Pakej A4 di bawah Jalan Utama Kedua. Pencapaian terbuka Limbang, Rambungan, Samarahan 2 dan Lingga kekal belum selesai.",
+    },
+    sourceUrl: "https://dayakdaily.com/rm385-million-batang-saribas-2-bridge-opens-to-public/",
+  },
+  {
+    date: "2026-12-07",
+    projectName: "New Kuching International Airport",
+    description: {
+      en: "Free Malaysia Today reported that GPS information chief Abdul Karim Rahman Hamzah said land acquisition for the proposed new Sarawak international airport at Tanjung Embang has been gazetted, with compensation payments expected to begin next year. Federal ADR approval and the open 2027 physical-construction year stay unresolved.",
+      ms: "Free Malaysia Today melaporkan ketua penerangan GPS Abdul Karim Rahman Hamzah berkata pengambilan tanah bagi cadangan lapangan terbang antarabangsa baharu Sarawak di Tanjung Embang telah diwartakan, dengan bayaran pampasan dijangka bermula tahun hadapan. Kelulusan ADR persekutuan dan tahun pembinaan fizikal terbuka 2027 kekal belum diselesaikan.",
+    },
+    sourceUrl: "https://www.freemalaysiatoday.com/category/nation/2026/12/06/land-acquisition-for-new-sarawak-airport-to-begin-next-year",
+  },
+  {
     date: "2026-11-30",
     projectName: "One-Stop Early Intervention Centre (OSEIC) Miri",
     description: {
