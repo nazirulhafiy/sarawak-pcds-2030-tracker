@@ -3,6 +3,69 @@ import { localizeSectors } from "./localization.js";
 
 const updateDefinitions = [
   {
+    date: "2026-12-14",
+    projectName: "KUTS — Kuching Urban Transportation System",
+    description: {
+      en: "Sarawak Tribune and DayakDaily reported the first ART unit began dedicated-guideway testing on 10 December 2026. Borneo Post and DayakDaily reported trial operations on the Rembus–Summer Mall route from 11 December 2026, with public operations targeted for March or April 2027. The open Rembus hydrogen plant relocation stays incomplete.",
+      ms: "Sarawak Tribune dan DayakDaily melaporkan unit ART pertama memulakan ujian di landasan khas pada 10 Disember 2026. Borneo Post dan DayakDaily melaporkan operasi percubaan di laluan Rembus–Summer Mall bermula 11 Disember 2026, dengan operasi awam disasarkan Mac atau April 2027. Pemindahan loji hidrogen Rembus yang terbuka kekal belum selesai.",
+    },
+    sourceUrl: "https://www.theborneopost.com/2026/12/11/art-public-operation-to-start-by-april-in-samarahan/",
+  },
+  {
+    date: "2026-12-14",
+    projectName: "Green Hydrogen Economy — H2ornbill & H2biscus",
+    description: {
+      en: "The Edge, citing Bloomberg, reported that Sumitomo announced cancellation of H2ornbill after missing a Japanese subsidy. Borneo Post quoted the Premier saying the Japan hydrogen collaboration is deferred, not cancelled. Open plan, FID, construction and production milestones stay incomplete; the USD4.2 billion package figure is unchanged.",
+      ms: "The Edge, merujuk Bloomberg, melaporkan Sumitomo mengumumkan pembatalan H2ornbill selepas gagal mendapat subsidi Jepun. Borneo Post memetik Premier bahawa kerjasama hidrogen Jepun ditangguhkan, bukan dibatalkan. Pencapaian terbuka bagi pelan, FID, pembinaan dan pengeluaran kekal belum selesai; angka pakej USD4.2 bilion tidak berubah.",
+    },
+    sourceUrl: "https://theedgemalaysia.com/node/828836",
+  },
+  {
+    date: "2026-12-14",
+    projectName: "Kota Petra Green Technology Park",
+    description: {
+      en: "The Star reported a conditional Phase 1 solar land sublease agreement on 2 September 2026. A KLSE Screener company announcement shows shareholders approved the sublease at an EGM on 19 November 2026. Phase 1 site clearing, commercial operations and the Sungai Serai bridge stay open.",
+      ms: "The Star melaporkan perjanjian pajakan tanah solar Fasa 1 bersyarat pada 2 September 2026. Pengumuman syarikat di KLSE Screener menunjukkan pemegang saham meluluskan pajakan itu di EGM pada 19 November 2026. Pembersihan tapak Fasa 1, operasi komersial dan jambatan Sungai Serai kekal terbuka.",
+    },
+    sourceUrl: "https://www.thestar.com.my/business/business-news/2026/09/02/zecon-proposes-to-sublease-land-for-rm5436mil-in-related-party-deal",
+  },
+  {
+    date: "2026-12-14",
+    projectName: "Sarawak Cancer Centre",
+    description: {
+      en: "Borneo Post reported that Budget 2027 allocated RM20 million for Sarawak Cancer Centre implementation. The design-and-build tender remains live, with SST still targeted for Q1 2027 and completion in 2032.",
+      ms: "Borneo Post melaporkan Belanjawan 2027 memperuntukkan RM20 juta untuk pelaksanaan Pusat Kanser Sarawak. Tender reka dan bina kekal dibuka, dengan SST masih disasarkan S1 2027 dan penyiapan pada 2032.",
+    },
+    sourceUrl: "https://www.theborneopost.com/2026/10/12/2027-sarawak-budget-rm20-mln-allocated-for-rm1-5-bln-sarawak-cancer-centre",
+  },
+  {
+    date: "2026-12-14",
+    projectName: "Yayasan Sarawak International Secondary Schools Expansion",
+    description: {
+      en: "Sarawak Tribune reported that Budget 2027 allocated RM38 million for the Bintulu and Miri YSISS campuses. Completion of those campuses in 2027 and the sixth campus remain open.",
+      ms: "Sarawak Tribune melaporkan Belanjawan 2027 memperuntukkan RM38 juta untuk kampus YSISS Bintulu dan Miri. Penyiapan kampus tersebut pada 2027 dan kampus keenam kekal terbuka.",
+    },
+    sourceUrl: "https://www.sarawaktribune.com/two-new-international-school-campuses-in-the-pipeline-for-bintulu-miri",
+  },
+  {
+    date: "2026-12-14",
+    projectName: "SCORE — Sarawak Corridor of Renewable Energy",
+    description: {
+      en: "DayakDaily reported that as of September 2026 the MMMLL road Package 1 had reached 39.93 percent and Package 2 32.56 percent. The 2030 MMMLL completion target and the open URDA, HDA and NRDA rural-infrastructure outcome stay incomplete.",
+      ms: "DayakDaily melaporkan setakat September 2026 jalan MMMLL Pakej 1 mencapai 39.93 peratus dan Pakej 2 32.56 peratus. Sasaran penyiapan MMMLL 2030 serta hasil infrastruktur luar bandar URDA, HDA dan NRDA yang terbuka kekal belum selesai.",
+    },
+    sourceUrl: "https://dayakdaily.com/rm3-8-bln-miri-marudi-mulu-long-panai-long-lama-road-project-ahead-of-schedule-both-packages-exceed-30-pct",
+  },
+  {
+    date: "2026-12-14",
+    projectName: "Bintulu-Samalaju Gas Pipeline",
+    description: {
+      en: "The Edge and Borneo Post reported that PETROS signed a gas sales agreement with Press Metal Bintulu around 9 December 2026, a second Samalaju industrial customer after the November OCI TerraSus agreement. Physical Samalaju Industrial Zone gas supply stays open for 2026.",
+      ms: "The Edge dan Borneo Post melaporkan PETROS menandatangani perjanjian jualan gas dengan Press Metal Bintulu sekitar 9 Disember 2026, pelanggan industri Samalaju kedua selepas perjanjian OCI TerraSus pada November. Bekalan gas fizikal Zon Perindustrian Samalaju kekal terbuka untuk 2026.",
+    },
+    sourceUrl: "https://theedgemalaysia.com/node/829116",
+  },
+  {
     date: "2026-12-07",
     projectName: "Coastal Road Network and Second Trunk Road (CSTR)",
     description: {

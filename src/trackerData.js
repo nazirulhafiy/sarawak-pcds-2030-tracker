@@ -1,5 +1,5 @@
 // ─── DATA ───────────────────────────────────────────────────────────────────
-export const LAST_UPDATED = "2026-12-07";
+export const LAST_UPDATED = "2026-12-14";
 
 const PCDS_SUMMARY = {
   name: "PCDS 2030 — Overarching Framework",
@@ -518,6 +518,7 @@ export const SECTORS = [
           { date: "2025-12-16", text: "Prime Minister directed expedited Q1 2026 tendering", done: true },
           { date: "2025-12-17", text: "Sarawak committed RM500M for medical equipment", done: true },
           { date: "2026-07-07", text: "Design-and-build procurement stage confirmed", done: true },
+          { date: "2026-10-12", text: "Budget 2027 allocated RM20 million for implementation", done: true },
           { date: "2026-10-20", text: "DUS confirmed design-and-build tender still live", done: true },
           { date: "2027-Q1", text: "Surat Setuju Terima (SST) is issued", done: false },
           { date: "2032", text: "Cancer centre reaches completion", done: false },
@@ -528,6 +529,7 @@ export const SECTORS = [
           { label: "DayakDaily — RM500M medical equipment fronted (Dec 2025)", url: "https://dayakdaily.com/patients-cannot-wait-sarawak-fronts-rm500-mln-for-cancer-centre-medical-equipment/" },
           { label: "Sarawak Tribune — Tender stage (May 2026)", url: "https://www.sarawaktribune.com/sarawak-cancer-centre-enters-tender-stage/" },
           { label: "DayakDaily — Tender begins, 2032 completion target (Jul 2026)", url: "https://dayakdaily.com/sarawak-cancer-centre-targets-2032-completion-as-design-and-build-tender-process-begins/" },
+          { label: "Borneo Post — Budget 2027 RM20M Cancer Centre allocation (Oct 2026)", url: "https://www.theborneopost.com/2026/10/12/2027-sarawak-budget-rm20-mln-allocated-for-rm1-5-bln-sarawak-cancer-centre" },
           { label: "DayakDaily — SST Q1 2027; 2032 completion (Oct 2026)", url: "https://dayakdaily.com/rm1-5-bln-sarawak-cancer-centre-targets-2032-completion-with-310-beds/" },
         ],
       },
@@ -601,6 +603,7 @@ export const SECTORS = [
           { label: "Sin Chew - Bintulu CSS and TTG keys handed to the ministry (Aug 2026)", url: "https://sarawak.sinchew.com.my/news/20260827/sarawak/7792203" },
           { label: "Utusan Borneo — TTG Bintulu cum CSSC ops Q1 2027 (Nov 2026)", url: "https://www.utusanborneo.com.my/2026/11/11/ttg-di-bintulu-miri-siap-dibina-dijangka-beroperasi-suku-pertama-2027" },
           { label: "Borneo Post — Bintulu TTG cum CSSC ops Q1 2027 (Nov 2026)", url: "https://www.theborneopost.com/2026/11/12/bintulu-miri-homeless-transit-centres-set-to-open-in-q1-2027/" },
+          { label: "Borneo Post — Bintulu TTG readiness; electricity pending; Q1 2027 phased ops (Dec 2026)", url: "https://www.theborneopost.com/2026/12/07/bintulu-ttg-operations-to-begin-in-phases-from-q1-2027" },
         ],
       },
     ],
@@ -737,6 +740,8 @@ export const SECTORS = [
           { date: "2025-10", text: "30-year power purchase agreement signed", done: true },
           { date: "2026-05-16", text: "Phase 1 site preparation reached 150 cleared acres", done: true },
           { date: "2026-07-24", text: "RM328M Phase 1 EPCC contract awarded", done: true },
+          { date: "2026-09-02", text: "Conditional Phase 1 solar land sublease agreement signed", done: true },
+          { date: "2026-11-19", text: "Shareholders approved Phase 1 solar land sublease", done: true },
           { date: "TBD", text: "Phase 1 site clearing completes", done: false },
           { date: "2027-12", text: "Commercial operations begin", done: false },
           { date: "2028-08", text: "Permanent Sungai Serai bridge reaches completion", done: false },
@@ -745,6 +750,8 @@ export const SECTORS = [
           { label: "Zecon - Kota Petra Green Technology Park", url: "https://zecon.com.my/project/kota-petra-green-technology-park/" },
           { label: "UKAS - Kota Petra Phase 1 progress (May 2026)", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/41040" },
           { label: "The Star - RM328M Phase 1 EPCC contract (Jul 2026)", url: "https://www.thestar.com.my/business/business-news/2026/07/24/zecon-unit-secures-contract-for-sarawak-solar-project" },
+          { label: "The Star — Conditional Phase 1 solar land sublease (Sep 2026)", url: "https://www.thestar.com.my/business/business-news/2026/09/02/zecon-proposes-to-sublease-land-for-rm5436mil-in-related-party-deal" },
+          { label: "KLSE Screener — Zecon EGM approved Phase 1 sublease (Nov 2026)", url: "https://www.klsescreener.com/v2/announcements/view/11705389" },
         ],
       },
       {
@@ -843,6 +850,7 @@ export const SECTORS = [
           { date: "2025-09", text: "Three campuses completed statewide", done: true },
           { date: "2025-09", text: "Sibu campus opening date announced", done: true },
           { date: "2026-01-31", text: "Miri and Bintulu construction commenced", done: true },
+          { date: "2026-10-12", text: "Budget 2027 allocated RM38 million for Bintulu and Miri campuses", done: true },
           { date: "2027", text: "Miri and Bintulu campuses reach completion", done: false },
           { date: "TBD", text: "Sixth campus reaches completion", done: false },
         ],
@@ -855,6 +863,7 @@ export const SECTORS = [
           { label: "Borneo Post — Six-school YSISS network (Sep 2025)", url: "https://www.theborneopost.com/2025/09/07/dr-annuar-ysiss-established-to-uplift-rural-low-income-students/" },
           { label: "DayakDaily — Miri and Bintulu underway; sixth school in planning / Betong-division discussions (Jan 2026)", url: "https://dayakdaily.com/yayasan-swak-intl-secondary-school-campuses-in-bintulu-miri-underway-sixth-school-planned/" },
           { label: "Sarawak Tribune — Miri construction commenced (Jan 2026)", url: "https://www.sarawaktribune.com/construction-has-begun-on-yayasan-sarawak-international-school-in-miri/" },
+          { label: "Sarawak Tribune — Budget 2027 RM38M for Bintulu and Miri campuses (Oct 2026)", url: "https://www.sarawaktribune.com/two-new-international-school-campuses-in-the-pipeline-for-bintulu-miri" },
         ],
       },
     ],
@@ -953,6 +962,7 @@ export const SECTORS = [
         milestones: [
           { date: "2025-05-10", text: "More than RM125B investment attracted and 53,000 jobs created", done: true },
           { date: "2026-04-01", text: "Approved investment reaches RM151.5B across 655 projects", done: true },
+          { date: "2026-09", text: "MMMLL road Package 1 reached 39.93 percent and Package 2 32.56 percent", done: true },
           { date: "2030", text: "Miri–Marudi–Mulu road (142 km) reaches completion", done: false },
           { date: "TBD", text: "URDA, HDA and NRDA complete rural infrastructure", done: false },
         ],
@@ -962,6 +972,7 @@ export const SECTORS = [
           { label: "DayakDaily — RECODA implementing 243 rural infrastructure projects (Apr 2026)", url: "https://dayakdaily.com/243-critical-projects-worth-rm4-5-bln-to-boost-infrastructure-devt-rural-connectivity-across-sarawak/" },
           { label: "Sarawak Tribune — SCORE approved investment RM151.5B (Apr 2026)", url: "https://www.sarawaktribune.com/recoda-drives-rm4-5-billion-infrastructure-push-strengthens-rural-connectivity/" },
           { label: "Suara Sarawak — Pelaburan diluluskan SCORE RM151.5 bilion (Apr 2026)", url: "https://suarasarawak.my/recoda-diamanah-laksana-243-projek-infrastruktur-asas-kritikal/" },
+          { label: "DayakDaily — MMMLL Package 1 39.93 percent and Package 2 32.56 percent as of Sep 2026 (Oct 2026)", url: "https://dayakdaily.com/rm3-8-bln-miri-marudi-mulu-long-panai-long-lama-road-project-ahead-of-schedule-both-packages-exceed-30-pct" },
           { label: "RECODA official site", url: "https://recoda.gov.my/" },
         ],
       },
@@ -1069,6 +1080,7 @@ export const SECTORS = [
           { date: "2026-05-12", text: "Pipeline pre-commissioning activities notified", done: true },
           { date: "2026-10-19", text: "Pipeline reached 96 percent completion", done: true },
           { date: "2026-11-11", text: "Gas sales agreement signed with first Samalaju industrial customer", done: true },
+          { date: "2026-12-09", text: "Gas sales agreement signed with Press Metal Bintulu", done: true },
           { date: "2026", text: "Samalaju Industrial Zone receives gas supply", done: false },
         ],
         sources: [
@@ -1078,6 +1090,8 @@ export const SECTORS = [
           { label: "Borneo Post — Premier: Kidurong–Samalaju pipeline; Samalaju gas by end-2026 (Oct 2026)", url: "https://www.theborneopost.com/2026/10/10/premier-sarawak-records-rm11-2-billion-in-approved-investments-in-first-half-of-year/" },
           { label: "DayakDaily — Kidurong–Samalaju pipeline 96 percent (Oct 2026 DUN)", url: "https://dayakdaily.com/kuching-low-carbon-hub-in-tanjung-embang-eyes-rm300b-investments-180000-jobs-by-2035/" },
           { label: "Borneo Post — OCI TerraSus gas sales agreement with PETROS (Nov 2026)", url: "https://www.theborneopost.com/2026/11/12/oci-terrasus-inks-gas-sales-partnership-with-petros/" },
+          { label: "The Edge — PETROS Press Metal Bintulu GSA (Dec 2026)", url: "https://theedgemalaysia.com/node/829116" },
+          { label: "Borneo Post — PETROS Press Metal Bintulu GSA (Dec 2026)", url: "https://www.theborneopost.com/2026/12/10/petros-inks-gas-sales-agreement-with-press-metal-for-samalaju-operations" },
         ],
       },
       {
@@ -1225,9 +1239,10 @@ export const SECTORS = [
           { date: "2026-08-28", text: "Final girder installed for 400m Sungai Kuap ART bridge", done: true },
           { date: "2026-09", text: "Phase 1 reached 49 percent progress", done: true },
           { date: "2026-10-19", text: "Blue Line Phase 1 Rembus to Northbank reached 88 percent physical progress", done: true },
-          { date: "2026-Q4", text: "ART pilot service begins", done: false },
+          { date: "2026-12-10", text: "First ART unit began dedicated-guideway testing", done: true },
+          { date: "2026-12-11", text: "ART trial operations began on Rembus–Summer Mall route", done: true },
           { date: "2026-Q4", text: "Rembus hydrogen plant relocation completes", done: false },
-          { date: "2027", text: "ART commercial service begins", done: false },
+          { date: "2027-Q2", text: "ART commercial service begins", done: false },
           { date: "2030-Q3", text: "KUTS reaches overall project completion", done: false },
           { date: "TBD", text: "Hydrogen-powered feeder bus network enters service", done: false },
         ],
@@ -1246,6 +1261,10 @@ export const SECTORS = [
           { label: "DayakDaily — ART pilot by end-2026; Phase 1 at 49 percent (Oct 2026)", url: "https://dayakdaily.com/kuching-art-pilot-run-targeted-by-end-2026-as-kuts-phase-1-hits-49-pct-progress/" },
           { label: "Malay Mail — ART pilot end-2026 Rembus–Northbank (Nov 2026)", url: "https://www.malaymail.com/news/malaysia/2026/11/12/sarawak-targets-year-end-pilot-launch-for-art-service-on-rembus-northbank-route-says-abang-johari/243008" },
           { label: "DayakDaily — ART end-Dec or early Jan Rembus–NorthBank (Nov 2026)", url: "https://dayakdaily.com/hydrogen-powered-art-service-between-samarahan-kuching-expected-by-early-january-says-premier/" },
+          { label: "Sarawak Tribune — First ART unit guideway testing (Dec 2026)", url: "https://www.sarawaktribune.com/first-art-unit-begins-testing-on-dedicated-guideway-from-kaaf-to-rembus-depot" },
+          { label: "DayakDaily — First ART unit KAAF to Rembus journey (Dec 2026)", url: "https://dayakdaily.com/kuchings-first-art-unit-crosses-sejingkat-bridge-on-maiden-journey-to-rembus-depot" },
+          { label: "Borneo Post — ART trial run; public ops Mar/Apr 2027 (Dec 2026)", url: "https://www.theborneopost.com/2026/12/11/art-public-operation-to-start-by-april-in-samarahan/" },
+          { label: "DayakDaily — ART public ops targeted Mar/Apr 2027 (Dec 2026)", url: "https://dayakdaily.com/sarawak-art-public-operations-targeted-for-march-or-april-2027/" },
         ],
       },
       {
@@ -1441,7 +1460,7 @@ export const SECTORS = [
         lead: "SEDC Energy",
         value: "USD4.2 billion",
         summary:
-          "Two export-scale green hydrogen projects at the Sarawak H2 Hub in Bintulu. A 2024 strategic partnership package of USD4.2 billion covers H2biscus, H2ornbill, shared hub infrastructure and the Rembus Depot, with no project-level split, supporting Sarawak's hydrogen-export ambitions.",
+          "Two export-scale green hydrogen projects at the Sarawak H2 Hub in Bintulu under a 2024 USD4.2 billion partnership package covering H2biscus, H2ornbill, shared hub infrastructure and the Rembus Depot, with no project-level split. Sumitomo has announced cancellation of H2ornbill after a Japanese subsidy miss, while the Premier describes the Japan collaboration as deferred rather than cancelled; H2biscus remains subsidy-dependent and domestic hydrogen work continues.",
         milestones: [
           { date: "2022-09", text: "H2biscus renewable power memorandum signed", done: true },
           { date: "2023-10", text: "H2ornbill joint development agreement signed", done: true },
@@ -1450,6 +1469,7 @@ export const SECTORS = [
           { date: "2025-06-09", text: "Both projects reached front-end engineering design", done: true },
           { date: "2026-05-27", text: "Original H2ornbill Japan-export concept suspended", done: true },
           { date: "2026-06-09", text: "Export project scopes entered recalibration", done: true },
+          { date: "2026-12-08", text: "Sumitomo announced cancellation of H2ornbill", done: true },
           { date: "TBD", text: "Announcement of updated project plan and production timeline", done: false },
           { date: "TBD", text: "Final investment decisions for H2biscus and H2ornbill", done: false },
           { date: "TBD", text: "Construction of hydrogen facilities begins", done: false },
@@ -1465,6 +1485,8 @@ export const SECTORS = [
           { label: "Free Malaysia Today — Projects scaled down over weak demand (Apr 2026)", url: "https://www.freemalaysiatoday.com/category/nation/2026/04/08/sarawak-hydrogen-projects-scaled-down-over-weak-demand/" },
           { label: "Borneo Post - Original H2ornbill export concept suspended (May 2026)", url: "https://www.theborneopost.com/2026/05/27/sarawaks-hydrogen-initiative-scaled-down-on-funding-constraints/" },
           { label: "Borneo Post — Project scopes recalibrated (Jun 2026)", url: "https://www.theborneopost.com/2026/06/09/sarawak-recalibrates-h2biscus-and-h2ornbill-hydrogen-projects-amid-financial-constraints/" },
+          { label: "The Edge / Bloomberg — Sumitomo cancelled H2ornbill (Dec 2026)", url: "https://theedgemalaysia.com/node/828836" },
+          { label: "Borneo Post — Premier: Japan hydrogen project deferred not cancelled (Dec 2026)", url: "https://www.theborneopost.com/2026/12/11/hydrogen-project-with-japan-deferred-not-cancelled-says-abg-johari/" },
         ],
       },
       {
