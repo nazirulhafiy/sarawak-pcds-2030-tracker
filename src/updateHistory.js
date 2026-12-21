@@ -4,12 +4,39 @@ import { localizeSectors } from "./localization.js";
 const updateDefinitions = [
   {
     date: "2026-12-21",
+    projectName: "Baleh Hydroelectric Project",
+    description: {
+      en: "POWERCHINA reported that first-phase face-slab concrete for the Baleh dam was completed on 3 December 2026. Two later face-slab phases remain. Reservoir impoundment from September 2027 and later generation milestones stay open.",
+      ms: "POWERCHINA melaporkan penuangan konkrit panel muka empangan Baleh fasa pertama siap pada 3 Disember 2026. Dua fasa panel muka kemudian kekal. Penakungan takungan dari September 2027 dan pencapaian penjanaan kemudian kekal terbuka.",
+    },
+    sourceUrl: "https://www.powerchina.cn/zxzx/jcdt/art/2026/art_e3a15ccd33f04e269c182b7bef5c0bfc.html",
+  },
+  {
+    date: "2026-12-21",
+    projectName: "Sarawak Artificial Intelligence Centre (SAIC)",
+    description: {
+      en: "SAIC reported that it signed a Memorandum of Agreement with JKR Sarawak during HPTN 2026. The first named project is TecEyes. The signing day is not stated. HPTN ran on 1 and 2 December 2026, so the milestone uses December 2026. Publication of the Sarawak AI Blueprint stays open.",
+      ms: "SAIC melaporkan ia menandatangani Memorandum Perjanjian dengan JKR Sarawak semasa HPTN 2026. Projek pertama yang dinamakan ialah TecEyes. Hari tandatangan tidak dinyatakan. HPTN berlangsung pada 1 dan 2 Disember 2026, jadi pencapaian menggunakan Disember 2026. Penerbitan Pelan Induk AI Sarawak kekal terbuka.",
+    },
+    sourceUrl: "https://saic.com.my/research-updates/sarawak-artificial-intelligence-centre-saic-memorandum-of-agreement-moa-with-the",
+  },
+  {
+    date: "2026-12-21",
+    projectName: "SMD Semiconductor — GaN Chip Development",
+    description: {
+      en: "The Star quoted SMD Semiconductor that keteq.GaN has been demonstrated in a power-conversion prototype since its 5 October unveiling, and that an initial Linyang order for technical evaluation, design-in and qualification has been received, targeting 2027 integration. Event dates were not published. Global IP registration and commercialisation stay open.",
+      ms: "The Star memetik SMD Semiconductor bahawa keteq.GaN telah ditunjukkan dalam prototaip penukaran kuasa sejak pelancaran 5 Oktober, dan pesanan awal Linyang bagi penilaian teknikal, reka bentuk dan kelayakan telah diterima, dengan sasaran integrasi 2027. Tarikh peristiwa tidak diterbitkan. Pendaftaran harta intelek global dan pengkomersialan kekal terbuka.",
+    },
+    sourceUrl: "https://www.thestar.com.my/news/nation/2026/12/19/powering-a-smarter-future",
+  },
+  {
+    date: "2026-12-21",
     projectName: "AirBorneo (formerly MASwings)",
     description: {
-      en: "AirBorneo was added as a live card after its 1 January 2026 takeover of MASwings, Kuching–Kuala Lumpur, Singapore and Jakarta jet launches, and planned 2027 fleet modernisation with eight ATR 72-600 aircraft.",
-      ms: "AirBorneo ditambah sebagai kad langsung selepas pengambilalihan MASwings pada 1 Januari 2026, pelancaran jet Kuching–Kuala Lumpur, Singapura dan Jakarta, serta pemodenan armada 2027 yang dirancang dengan lapan pesawat ATR 72-600.",
+      en: "AirBorneo was added as a live card after its 1 January 2026 takeover of MASwings, Kuching–Kuala Lumpur, Singapore and Jakarta jet launches, and planned 2027 fleet modernisation with eight ATR 72-600 aircraft. The Star and Malay Mail record the Kuching to Singapore inaugural flight on 22 July 2026. That Singapore jet launch is now a dated milestone. Fleet modernisation stays open.",
+      ms: "AirBorneo ditambah sebagai kad langsung selepas pengambilalihan MASwings pada 1 Januari 2026, pelancaran jet Kuching–Kuala Lumpur, Singapura dan Jakarta, serta pemodenan armada 2027 yang dirancang dengan lapan pesawat ATR 72-600. The Star dan Malay Mail merekodkan penerbangan sulung Kuching ke Singapura pada 22 Julai 2026. Pelancaran jet Singapura itu kini ialah pencapaian bertarikh. Pemodenan armada kekal terbuka.",
     },
-    sourceUrl: "https://www.theborneopost.com/2026/12/16/airborneo-more-than-rebranding-of-maswings-says-ceo/",
+    sourceUrl: "https://www.thestar.com.my/business/business-news/2026/07/23/airborneo-sees-strong-demand-for-its-first-international-route-from-kuching-to-singapore",
   },
   {
     date: "2026-12-21",
