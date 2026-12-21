@@ -4,7 +4,10 @@
 
 The V2 interface includes English and Malay About pages at `/about/` and
 `/bm/about/`. They explain scope, public sources, status definitions, milestone limits,
-independence and correction contact details. V2 is the current Preview and Production interface.
+independence and correction contact details. The About source section states that official
+PCDS 2030 and Sarawak 13th Malaysia Plan documents are the research basis for inclusion, and
+that live cards cite public webpages only rather than PDF files. V2 is the current Preview and
+Production interface.
 
 This site is an independent public tracker for major Sarawak development projects connected to the Post COVID-19 Development Strategy 2030. English site title, tagline, deck, description, and About lead are owned by [`data/site.json`](../data/site.json).
 
@@ -27,19 +30,24 @@ Secondary users:
 
 The current product is a small static React site with:
 
-- Header: "Sarawak Development Monitor" and the site title from `data/site.json`.
+- Header: English kicker "Sarawak Development Monitor", BM kicker "Pemantau Pembangunan Sarawak",
+  and the site title from `data/site.json`.
 - Summary metrics for tracked projects, ongoing projects, planning projects, completed projects, and milestones.
 - A URL-backed project search below the metrics. Its quiet default state shows only the search icon;
-  once a query is entered, a right-aligned × control appears to clear it.
+  once a query is entered, a right-aligned × control appears to clear it. Search is token-AND across
+  each card, so a multi-word query can match across name, summary, milestones, and other public
+  card fields.
 - Last updated indicator beneath the page description, sourced from `LAST_UPDATED` in `src/trackerData.js`.
 - Status filters for all, planning, ongoing, and completed projects. Pressing the selected Planning,
-  Ongoing, or Completed metric a second time resets the status view to all projects.
+  Ongoing, or Completed metric a second time resets the status view to all projects. Status and
+  category filters are also written to the URL as `status` and `cat`. Default all-projects
+  selections are omitted. Shared links restore search, status, and category together.
 - A horizontally scrollable row of specific project categories beneath the metrics, paired with the
   project search. Category and status filters can be combined. The selected category remains visible,
   can be pressed again to return to `All`, and uses `All` as the second explicit reset path.
   Classification pills inside project cards are static identity labels so the global row remains the
   single category-filtering surface.
-- A compact `EN | BM` control that switches instantly after hydration while retaining normal links to separately pre-rendered English and BM routes. Language options provide a restrained hover, focus, and press response; the selected option temporarily flattens when the alternate option is being explored. The BM presentation translates the interface, project summaries, facts, milestones, and editorial update history into Malaysian Bahasa Melayu while keeping the site identity and project titles in English and preserving canonical project identities and source links. The BM introduction uses the idiomatic phrase `platform pemantauan bebas`, while the footer retains the quoted English phrase `'Project tracker'` as part of the site's identity.
+- A compact `EN | BM` control that switches instantly after hydration while retaining normal links to separately pre-rendered English and BM routes. Language options provide a restrained hover, focus, and press response; the selected option temporarily flattens when the alternate option is being explored. The BM presentation translates the interface, project summaries, facts, milestones, and editorial update history into Malaysian Bahasa Melayu while keeping the site identity and project titles in English and preserving canonical project identities and source links. The BM introduction uses the idiomatic phrase `platform pemantauan bebas`. BM shell copy uses `Pemantau Pembangunan Sarawak`, `Penjejak`, and `penjejak projek` rather than leftover English `Tracker` labels.
 - An icon theme control that defaults to the reader's system preference, supports explicit light or dark selection, remembers that selection locally, and animates its icon, hover surface, and press state when toggled.
 - Status and category filters use restrained hover, focus, and press responses. The active status
   temporarily flattens when another status is being explored. Card detail pills retain their
@@ -94,7 +102,9 @@ Production at `https://pcds2030.com` is the canonical, indexable public site. It
 includes route-specific canonical and social metadata, structured data, `robots.txt`, and a
 sitemap. Both tracker and update-history language pairs include reciprocal `hreflang` references.
 The pre-rendered tracker and update history give search engines meaningful content before
-client-side React runs. Unknown production paths use a branded GitHub Pages `404.html` with
+client-side React runs. Summary metric totals are present in that prerendered HTML, so first
+paint and non-JavaScript views show the real project and milestone counts. Unknown production
+paths use a branded GitHub Pages `404.html` with
 `noindex`; that shell is not listed in the sitemap.
 
 Shared links use an explicit 1200 by 630 social-preview image instead of allowing messaging apps

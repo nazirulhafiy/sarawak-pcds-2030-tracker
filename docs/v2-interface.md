@@ -17,7 +17,8 @@ accessible name. The reference navigation measures 64px high with 1232px of cent
 The concept supports light and dark themes. Language and theme controls appear at the right of the
 navigation bar on desktop. On mobile, the language control moves into the hamburger menu and is
 centred with the menu links, while the theme control remains beside the menu button. Language and
-page changes retain the concept query parameter and search query.
+page changes retain the concept query parameter and search query. Status and category filters
+also live in the `status` and `cat` query parameters.
 Critical navbar rules in the document head reserve the 64px layout and hide the animated brand
 elements until the concept stylesheet loads, so the first paint does not show an unstyled navbar
 at the far left.

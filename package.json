@@ -15,7 +15,7 @@
     "check:release": "node scripts/check-release-readiness.mjs",
     "icons:generate": "node scripts/generate-environment-favicons.mjs",
     "lint": "eslint .",
-    "test": "node --test src/analytics.test.js src/analyticsRegistry.test.js src/siteCopy.test.js",
+    "test": "node --test src/analytics.test.js src/analyticsRegistry.test.js src/siteCopy.test.js src/search.test.js src/trackerQuery.test.js",
     "preview": "vite preview",
     "preview:start": "node scripts/local-preview.mjs start",
     "preview:stop": "node scripts/local-preview.mjs stop",

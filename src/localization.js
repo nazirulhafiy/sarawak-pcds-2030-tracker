@@ -15,6 +15,7 @@ const EN = {
   navigation: { primary: "Primary navigation", home: "Home", tracker: "Tracker", updates: "Updates" },
   updatesPage: {
     title: "Updates",
+    conceptTitle: "Tracker Updates",
     intro: "A dated record of meaningful public developments reflected in the project tracker, with a supporting source for each entry.",
     entriesLabel: "PCDS 2030 public developments",
     backToTracker: "Project tracker",
@@ -92,12 +93,13 @@ const EN = {
 const MS = {
   metadata: { title: "Papan Pemuka PCDS 2030: Projek & Status | Sarawak", description: "Terokai penjejak projek PCDS 2030 bagi Strategi Pembangunan Pasca COVID-19 Sarawak 2030, termasuk status projek, pencapaian dan sumber awam." },
   languageControl: { label: "Bahasa", current: "Bahasa Melayu", switchTo: "English" },
-  navigation: { primary: "Navigasi utama", home: "Utama", tracker: "Tracker", updates: "Kemas Kini" },
+  navigation: { primary: "Navigasi utama", home: "Utama", tracker: "Penjejak", updates: "Kemas Kini" },
   updatesPage: {
     title: "Kemas Kini",
-    intro: "Rekod bertarikh mengenai perkembangan awam penting yang dicerminkan dalam 'project tracker', berserta sumber sokongan bagi setiap catatan.",
+    conceptTitle: "Kemas Kini Penjejak",
+    intro: "Rekod bertarikh mengenai perkembangan awam penting yang dicerminkan dalam penjejak projek, berserta sumber sokongan bagi setiap catatan.",
     entriesLabel: "Perkembangan awam PCDS 2030",
-    backToTracker: "Project tracker",
+    backToTracker: "Penjejak projek",
     source: "Sumber:",
   },
   themeToggle: {
@@ -146,7 +148,7 @@ const MS = {
   facts: { lead: "Peneraju / pihak terlibat", value: "Nilai dilaporkan", sources: "Sumber" },
   card: { sector: "Sektor", enabler: "Pemboleh", viewDetails: "Lihat butiran +", hideDetails: "Sembunyikan butiran −", expand: (name) => `Lihat butiran ${name}`, collapse: (name) => `Sembunyikan butiran ${name}`, expandAll: "Tunjukkan butiran semua projek", collapseAll: "Sembunyikan butiran semua projek" },
   header: {
-    kicker: "Sarawak Development Monitor",
+    kicker: "Pemantau Pembangunan Sarawak",
     context: brand.context,
     title: brand.product,
     lastUpdated: "Kemas kini terakhir:",
@@ -155,10 +157,10 @@ const MS = {
   },
   footer: {
     explore: "Terokai",
-    tracker: "Tracker",
+    tracker: "Penjejak",
     updates: "Kemas Kini",
     contact: "Hubungi",
-    independent: "'Project tracker' dibangunkan oleh hafiy.my. Tidak berafiliasi dengan Kerajaan Sarawak.",
+    independent: "Penjejak projek dibangunkan oleh hafiy.my. Tidak berafiliasi dengan Kerajaan Sarawak.",
     methodology: "Data diperoleh daripada laporan awam, portal berita dan pengumuman rasmi. Status dan pencapaian utama ialah rumusan terbaik berdasarkan maklumat yang tersedia.",
   },
   accessibility: {
