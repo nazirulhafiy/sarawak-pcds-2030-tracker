@@ -19,10 +19,12 @@ The active dashboard imports:
 Tracker rendering, derived metrics, filters, status grouping, sorting, milestone progress, source rendering, and last-updated formatting are implemented in `src/App.jsx`.
 
 `src/localization.js` is a presentation layer, not an independent evidence source. It stores
-explicit Malaysian Bahasa Melayu renderings of current project facts, summaries, and milestones.
-Project titles remain in English, while canonical names, URLs, date tokens, and completion flags
-stay shared with `src/trackerData.js`. Source citation labels remain in their original language so linked
-article and report titles are not misrepresented.
+explicit Malaysian Bahasa Melayu renderings of current project facts, summaries, and milestones,
+and of the BM shell labels that sit around that data. Project titles remain in English, while
+canonical names, URLs, date tokens, and completion flags stay shared with `src/trackerData.js`.
+Source citation labels remain in their original language so linked article and report titles are
+not misrepresented. Public status badges and Updates wording use the grouped labels `Completed`
+and `Selesai` rather than the detailed source status `Operational`.
 
 Additional repository source material:
 
@@ -32,7 +34,7 @@ Additional repository source material:
   and follow-up trigger. `npm run check:content` requires exact parity between active register
   records and active tracker cards.
 - `audit/pcds-audit.json`: prior evidence-quality and trackability audit notes. This file is not rendered by the dashboard and some counts/status labels differ from current `src/trackerData.js`, so it should be treated as methodology context rather than active dashboard data.
-- `docs/source-pdfs/*.pdf`: local PCDS framework and report material, including the main Post COVID-19 Development Strategy PDF, PCDS 2030 final report volumes, AIP economic-sector and enabler volumes, Sarawak Government PCDS 2030 highlights, Facts & Figures 2025, Sarawak innovative initiatives material, and the Sarawak 13th Malaysia Plan 2026-2030 executive summary. The 21 December 2026 review also identified two further official research PDFs for this folder: `Final Main Document_Sarawak 13th Malaysia Plan 2026-2030- FINAL.pdf` and `Facts  Figures 2025 (April 2026 revision).pdf`. Those two files are research references only and must never be cited on live cards. They were not stored on 21 December 2026 because the Premier Department attachment host returned HTTP 403 from the review environment, and the only Wayback captures were truncated at 5 MB. These PDFs are not automatically parsed by the app.
+- `docs/source-pdfs/*.pdf`: local PCDS framework and report material, including the main Post COVID-19 Development Strategy PDF, PCDS 2030 final report volumes, AIP economic-sector and enabler volumes, Sarawak Government PCDS 2030 highlights, Facts & Figures 2025, Sarawak innovative initiatives material, and the Sarawak 13th Malaysia Plan 2026-2030 executive summary. The 21 December 2026 review also stored two further official research PDFs in this folder: `Final Main Document_Sarawak 13th Malaysia Plan 2026-2030- FINAL.pdf` and `Facts  Figures 2025 (April 2026 revision).pdf`. Those two files are research references only and must never be cited on live cards. Official PCDS 2030 and 13MP documents remain the research basis for inclusion; live cards cite public webpages only. These PDFs are not automatically parsed by the app.
 - `README.md`, `docs/product.md`, `docs/design.md`, and `docs/backlog.md`: project memory and maintenance guidance.
 
 ## Current Data Fields
@@ -708,7 +710,7 @@ Explicit methodology found in docs/code:
 - The tracker is independent and public-facing.
 - Data is manually curated.
 - Public claims should have source links.
-- PCDS PDFs are confirmation and research references; live card claims require visible, project-specific public webpage evidence.
+- PCDS 2030 and 13MP PDFs are confirmation and research references; live card claims require visible, project-specific public webpage evidence and never cite PDF files.
 - Milestone statuses are best-effort based on available public information.
 - `LAST_UPDATED` is manually maintained.
 - Source links are not automatically checked.

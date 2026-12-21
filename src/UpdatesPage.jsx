@@ -145,7 +145,7 @@ export default function UpdatesPage({ language, onNavigate, headingRef, concept 
             <span className={concept ? 'tracker-title-context' : undefined}>PCDS 2030</span>
             {!concept && <br />}
             <span className={concept ? 'tracker-title-product' : undefined} style={{ color: "var(--brand)" }}>
-              {concept ? (language === 'ms' ? 'Kemas Kini Tracker' : 'Tracker Updates') : copy.updatesPage.title}
+              {concept ? copy.updatesPage.conceptTitle : copy.updatesPage.title}
             </span>
           </h1>
           <p

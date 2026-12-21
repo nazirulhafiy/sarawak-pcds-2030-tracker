@@ -12,6 +12,11 @@ import {
   localizeSectors,
 } from "./localization.js";
 import { getProjectAnchor, getRouteHref } from "./routes.js";
+import { filterRowsBySearch } from "./search.js";
+import {
+  getTrackerQueryFromWindow,
+  syncTrackerQueryToLocation,
+} from "./trackerQuery.js";
 import {
   EnvironmentBadge,
   LanguageToggle,
@@ -107,43 +112,6 @@ function filterRowsByClassification(rows, filterId) {
   }
 
   return rows;
-}
-
-function getSearchableProjectFields(row) {
-  return [
-    row.displayName,
-    row.name,
-    row.sectorName,
-    row.summary,
-    row.lead,
-    row.value,
-    ...row.milestones.map((milestone) => milestone.text),
-    ...row.sources.map((source) => source.label),
-  ].filter(Boolean);
-}
-
-function filterRowsBySearch(rows, query) {
-  const normalizedQuery = query.trim().replace(/\s+/g, " ").toLocaleLowerCase();
-
-  if (!normalizedQuery) {
-    return rows;
-  }
-
-  // A complete phrase must occur within one public field. This deliberately
-  // avoids loose multi-token matches spread across unrelated card content.
-  return rows.filter((row) =>
-    getSearchableProjectFields(row).some((field) =>
-      field.toLocaleLowerCase().includes(normalizedQuery)
-    )
-  );
-}
-
-function getInitialSearchQuery() {
-  if (typeof window === "undefined") {
-    return "";
-  }
-
-  return new URLSearchParams(window.location.search).get("q") || "";
 }
 
 function getMilestoneCountLabel(row, copy) {
@@ -256,16 +224,15 @@ const MetricEntranceContext = createContext(true);
 
 function useCountUp(target, duration = 1400) {
   const entranceStarted = useContext(MetricEntranceContext);
-  const [displayValue, setDisplayValue] = useState(0);
+  const safeTarget = Number.isFinite(target) ? target : 0;
+  const [displayValue, setDisplayValue] = useState(safeTarget);
 
   useEffect(() => {
-    if (!Number.isFinite(target) || target === 0 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      const frameId = window.requestAnimationFrame(() => setDisplayValue(Number.isFinite(target) ? target : 0));
-      return () => window.cancelAnimationFrame(frameId);
+    if (!entranceStarted || !Number.isFinite(target) || target === 0 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
     }
 
     let frameId = null;
-    if (!entranceStarted) return;
     let startTime = null;
     const animate = (timestamp) => {
       if (startTime === null) {
@@ -281,7 +248,10 @@ function useCountUp(target, duration = 1400) {
       }
     };
 
-    frameId = window.requestAnimationFrame(animate);
+    frameId = window.requestAnimationFrame(() => {
+      setDisplayValue(0);
+      frameId = window.requestAnimationFrame(animate);
+    });
 
     return () => {
       if (frameId !== null) {
@@ -290,7 +260,11 @@ function useCountUp(target, duration = 1400) {
     };
   }, [duration, target, entranceStarted]);
 
-  return displayValue;
+  if (!entranceStarted) {
+    return safeTarget;
+  }
+
+  return Number.isFinite(displayValue) ? displayValue : safeTarget;
 }
 
 function AnimatedMetricNumber({ value }) {
@@ -1637,7 +1611,8 @@ export default function App({ language = DEFAULT_LANGUAGE, onNavigate, headingRe
   }, [concept]);
   const [activeFilter, setActiveFilter] = useState("all");
   const [activeClassificationFilter, setActiveClassificationFilter] = useState("all");
-  const [searchQuery, setSearchQuery] = useState(getInitialSearchQuery);
+  const [searchQuery, setSearchQuery] = useState("");
+  const skipTrackerQuerySyncRef = useRef(true);
   const [expandedIds, setExpandedIds] = useState([]);
   const [filterPhase, setFilterPhase] = useState(null);
   const filterExitTimerRef = useRef(null);
@@ -1657,13 +1632,33 @@ export default function App({ language = DEFAULT_LANGUAGE, onNavigate, headingRe
   }, []);
 
   useEffect(() => {
-    const updateSearchFromLocation = () => {
-      setSearchQuery(getInitialSearchQuery());
+    const updateFiltersFromLocation = () => {
+      const nextQuery = getTrackerQueryFromWindow();
+      setSearchQuery(nextQuery.q);
+      setActiveFilter(nextQuery.status);
+      setActiveClassificationFilter(nextQuery.cat);
     };
 
-    window.addEventListener("popstate", updateSearchFromLocation);
-    return () => window.removeEventListener("popstate", updateSearchFromLocation);
+    const frameId = window.requestAnimationFrame(updateFiltersFromLocation);
+    window.addEventListener("popstate", updateFiltersFromLocation);
+    return () => {
+      window.cancelAnimationFrame(frameId);
+      window.removeEventListener("popstate", updateFiltersFromLocation);
+    };
   }, []);
+
+  useEffect(() => {
+    if (skipTrackerQuerySyncRef.current) {
+      skipTrackerQuerySyncRef.current = false;
+      return;
+    }
+
+    syncTrackerQueryToLocation({
+      q: searchQuery,
+      status: activeFilter,
+      cat: activeClassificationFilter,
+    });
+  }, [activeClassificationFilter, activeFilter, searchQuery]);
 
   const localizedSectors = localizeSectors(SECTORS, language);
   const rows = sortProjectRows(getProjectRows(localizedSectors, copy), language);
@@ -1722,21 +1717,6 @@ export default function App({ language = DEFAULT_LANGUAGE, onNavigate, headingRe
   const handleSearchChange = (nextQuery) => {
     setExpandedIds([]);
     setSearchQuery(nextQuery);
-
-    try {
-      const nextUrl = new URL(window.location.href);
-      const normalizedQuery = nextQuery.trim();
-
-      if (normalizedQuery) {
-        nextUrl.searchParams.set("q", normalizedQuery);
-      } else {
-        nextUrl.searchParams.delete("q");
-      }
-
-      window.history.replaceState(window.history.state, "", nextUrl);
-    } catch {
-      // Search remains useful when the browser does not permit URL updates.
-    }
   };
   const toggleTheme = (nextTheme) => {
     applyDocumentTheme(nextTheme);

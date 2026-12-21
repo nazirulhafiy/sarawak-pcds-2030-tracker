@@ -69,7 +69,7 @@ export const STATIC_ROUTES = [
     metadata: {
       title: "Kemas Kini PCDS 2030: Perkembangan Projek dan Sektor | Sarawak",
       description:
-        "Ikuti perkembangan awam bertarikh bagi projek dan sektor PCDS 2030, berserta pautan sumber dan laluan kembali ke 'project tracker'.",
+        "Ikuti perkembangan awam bertarikh bagi projek dan sektor PCDS 2030, berserta pautan sumber dan laluan kembali ke penjejak projek.",
     },
     alternates: updatesAlternates,
   },

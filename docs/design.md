@@ -114,7 +114,7 @@ horizontally.
 
 ## Typography
 
-The app imports Inter from Google Fonts inside `src/App.jsx`, with system font fallbacks.
+The app imports Inter from Google Fonts inside `src/App.jsx` and `src/UpdatesPage.jsx`, with system font fallbacks. Self-hosting Inter was considered and left unchanged: the current Google Fonts request is already a working shared load path, and adding licensed webfont files would be a separate asset change.
 
 Current type style:
 
@@ -201,11 +201,12 @@ Current interactions:
   and update-history pages. Each language option gently lifts and gains a tinted surface on
   hover or keyboard focus, with a small press response. When the alternate option is being
   hovered or focused, the selected option temporarily flattens so attention follows the
-  alternate choice. The site
-  kicker, main title, and project titles remain in English in both modes so the identity and project
-  names stay consistent across the tracker and its sources. The BM introduction uses the idiomatic
-  phrase `platform pemantauan bebas`; the footer retains the quoted English phrase `'Project tracker'`,
-  while the category label `Enabler` is presented as `Pemboleh`.
+  alternate choice. The main title and project titles remain in English in both modes so the
+  identity and project names stay consistent across the tracker and its sources. The BM kicker is
+  `Pemantau Pembangunan Sarawak`. BM shell labels use `Penjejak`, `Penjejak projek`, and
+  `penjejak projek` instead of the English words `Tracker` and `project tracker`. The BM
+  introduction uses the idiomatic phrase `platform pemantauan bebas`, while the category label
+  `Enabler` is presented as `Pemboleh`.
 - Light is the initial theme for first-time visitors regardless of their operating-system theme.
   The icon theme button switches between light and dark modes and remembers an explicit selection. Its
   single SVG morphs between sun and moon states by reshaping the centre, moving the crescent mask,
@@ -228,14 +229,23 @@ Current interactions:
   returns the status filter to Projects. Card milestone indicators mirror the dashboard metric format with a
   compact `1/5 complete` count; expanded cards retain the `Milestones` label and the full accessible
   wording.
-  On initial load or refresh, each numeric segment in the metric values counts up from zero over
-  `1.4s` with an eased finish. Compound values such as milestone completion animate both numbers
-  independently. Reduced-motion preferences show the final values immediately.
+  Public metric totals are seeded from the real counts so first paint, prerendered HTML, and
+  non-JavaScript views show the actual values rather than `0`. After JavaScript loads, each
+  numeric segment may count up from zero over `1.4s` with an eased finish. Compound values such
+  as milestone completion animate both numbers independently. Reduced-motion preferences keep
+  the final values immediately.
+  Status and category filters are written to the URL as `status` and `cat`, alongside the existing
+  `q` search parameter. Default `all` selections are omitted so shared links stay clean. Unknown
+  values fall back to the unfiltered view. Browser back and forward restore the same query, status,
+  and category state.
   On mobile, the milestone summary uses the shared brand teal for its progress fill against the
   neutral theme-aware track.
   The project search remains visually quiet at rest, showing only the search icon without visible
   placeholder text. A compact × clear control appears at the far right only while the field contains
-  text. The input and clear action retain localized accessible labels in both languages.
+  text. The input and clear action retain localized accessible labels in both languages. Multi-word
+  search is token-AND across the card: each token must appear in at least one public field on that
+  card, so queries such as `KUTS hydrogen` or `Baleh 2027` can match across name, summary, and
+  milestone text.
   The `Milestones` metric is a non-interactive progress summary, and project details expand or
   collapse individually. Choosing a status or category filter collapses expanded cards before
   applying the new filter. The separate status pill
@@ -274,10 +284,11 @@ Current interactions:
   link only to their supporting public sources.
 - The last-updated pill uses the text-presentation sequence `U+2197 U+FE0E` for its `↗︎` symbol so
   mobile platforms do not substitute an emoji glyph.
-- The BM introduction uses `platform pemantauan bebas`, the footer quotes the borrowed phrase
-  `'Project tracker'`, and navigation pills use the unquoted label `Project tracker`.
+- The BM introduction uses `platform pemantauan bebas`. The BM footer and Updates back-link use
+  `Penjejak projek`, and the BM Updates heading uses `Kemas Kini Penjejak`.
 - The tracker and update history share a compact two-column footer on desktop: a public-source note
-  and an Explore group with the short labels Tracker, Updates, and Contact or Hubungi. Contact opens
+  and an Explore group with the short labels Tracker / Penjejak, Updates / Kemas Kini, and Contact
+  or Hubungi. In V2 the tracker destination is labelled Projects / Projek. Contact opens
   the public hafiy.my email address with the tracker name prefilled as the subject. The active
   internal route uses `aria-current="page"` without changing its resting visual formatting. The two
   content blocks use equal internal spacing and a faint vertical separator, while the disclaimer row

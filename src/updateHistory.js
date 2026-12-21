@@ -114,8 +114,8 @@ const updateDefinitions = [
     date: "2026-11-30",
     projectName: "One-Stop Early Intervention Centre (OSEIC) Miri",
     description: {
-      en: "Utusan Borneo and Borneo Post reported the soft opening of OSEIC Miri on 24 November 2026, with capacity for 107 children and 102 already registered. The operations milestone is marked complete and the card status moves to Operational.",
-      ms: "Utusan Borneo dan Borneo Post melaporkan pembukaan awal OSEIC Miri pada 24 November 2026, dengan kapasiti 107 kanak-kanak dan 102 sudah berdaftar. Pencapaian operasi ditandai selesai dan status kad beralih kepada Beroperasi.",
+      en: "Utusan Borneo and Borneo Post reported the soft opening of OSEIC Miri on 24 November 2026, with capacity for 107 children and 102 already registered. The operations milestone is marked complete and the card status moves to Completed.",
+      ms: "Utusan Borneo dan Borneo Post melaporkan pembukaan awal OSEIC Miri pada 24 November 2026, dengan kapasiti 107 kanak-kanak dan 102 sudah berdaftar. Pencapaian operasi ditandai selesai dan status kad beralih kepada Selesai.",
     },
     sourceUrl: "https://www.utusanborneo.com.my/2026/11/24/perkhidmatan-intervensi-awal-untuk-kanak-kanak-berkeperluan-khas-diperluas-fatimah",
   },
