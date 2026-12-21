@@ -1,5 +1,5 @@
 // ─── DATA ───────────────────────────────────────────────────────────────────
-export const LAST_UPDATED = "2026-12-14";
+export const LAST_UPDATED = "2026-12-21";
 
 const PCDS_SUMMARY = {
   name: "PCDS 2030 — Overarching Framework",
@@ -72,7 +72,7 @@ export const SECTORS = [
         ],
         sources: [
           { label: "DayakDaily — Samalaju SME Cluster listed as under construction (May 2023)", url: "https://dayakdaily.com/sama-jaya-free-industrial-zone-samalaju-industrial-park-records-healthy-numbers-in-employment-wages-paid/" },
-          { label: "Borneo Post — Phases 1 and 2 completed (Oct 2023)", url: "https://web.archive.org/web/20231022155202/https://www.theborneopost.com/2023/10/20/swak-govt-continues-to-attract-more-high-quality-investments-to-become-high-income-economy-by-2030/" },
+          { label: "Borneo Post — Phases 1 and 2 completed (Oct 2023)", url: "https://www.theborneopost.com/2023/10/20/swak-govt-continues-to-attract-more-high-quality-investments-to-become-high-income-economy-by-2030/" },
           { label: "DayakDaily — 12MP completions include Samalaju SME Cluster Phases 1-2 (May 2026)", url: "https://dayakdaily.com/rm183-mln-approved-for-17-industrial-park-projects-in-swak-supporting-rural-growth-and-msmes/" },
           { label: "DayakDaily — Samalaju township and SME Cluster launch (Jun 2026)", url: "https://dayakdaily.com/samalaju-township-set-to-back-fast-growing-industrial-expansion/" },
           { label: "Jiwa Bakti — Kluster PKMS, anggaran kos RM223 juta (Jun 2026)", url: "https://jiwabakti.com.my/kluster-pkms-perkukuhkan-ekosistem-perindustrian/" },
@@ -232,6 +232,31 @@ export const SECTORS = [
           { label: "M-FICORD — Selangau PFA modern-technology sitting update (May 2025)", url: "https://mficord.sarawak.gov.my/web/subpage/news_view/1605" },
           { label: "DayakDaily — Three pig farming areas, Selangau 2028 works (May 2026)", url: "https://dayakdaily.com/sarawak-to-produce-860000-porkers-valued-at-rm1-29-billion-annually-through-3-pig-farming-areas/" },
           { label: "Borneo Post — Selangau PFA operations targeted for 2027 (Oct 2026)", url: "https://www.theborneopost.com/2026/10/20/dr-rundi-selangau-pig-farming-area-to-begin-operations-in-2027/" },
+        ],
+      },
+      {
+        name: "Lingga-Banting Paddy Granary Irrigation and Drainage Infrastructure Development Project",
+        displayName: "Lingga-Banting Paddy Granary",
+        status: "In Progress",
+        statusColor: "#d97706",
+        lead: "Sarawak Government",
+        value: "RM153.6 million",
+        summary:
+          "An irrigation, drainage and farm-road project for the Lingga-Banting paddy granary in Sri Aman Division, including a 12.7 km farm road. The federal agriculture ministry allocated RM153.6 million for Phase 1 irrigation and drainage works in Blocks C and D and the Lingga/Banting scheme.",
+        milestones: [
+          { date: "2024-05", text: "Federal agriculture ministry (KPKM) allocated RM153.6 million for Phase 1 irrigation and drainage infrastructure", done: true },
+          { date: "2025", text: "Land acquisition process began", done: true },
+          { date: "2026", text: "Land acquisition process completed early in the year", done: true },
+          { date: "2027", text: "New consultant appointed to review and redesign the project", done: false },
+          { date: "2028", text: "Farm road and other project components resume construction", done: false },
+          { date: "2030", text: "Farm road reaches completion", done: false },
+        ],
+        sources: [
+          { label: "Sarawak Tribune — Lingga-Banting construction to resume in 2028 (13 Oct 2026)", url: "https://www.sarawaktribune.com/lingga-banting-paddy-project-construction-to-resume-in-2028/" },
+          { label: "TVS — Jalan ladang jelapang padi Lingga/Banting disambung 2028 (13 Oct 2026)", url: "https://www.tvsarawak.my/2026/10/13/dun-sarawak-jalan-ladang-jelapang-padi-lingga-banting-disambung-semula-2028/" },
+          { label: "Utusan Sarawak — Jalan ladang Lingga-Banting disambung 2028, siap 2030 (13 Oct 2026)", url: "https://utusansarawak.com.my/dun-projek-jalan-ladang-lingga-banting-yang-terhenti-dijangka-disambung-2028-siap-2030/" },
+          { label: "Sarawak Tribune — RM153.6 million for irrigation project (26 May 2024)", url: "https://www.sarawaktribune.com/rm153-6-million-for-irrigation-project/" },
+          { label: "Premier Department / UKAS — KPKM RM153.6 juta Lingga/Banting (25 May 2024)", url: "https://premierdept.sarawak.gov.my/web/subpage/news_view/2182/UKAS" },
         ],
       },
     ],
@@ -531,6 +556,8 @@ export const SECTORS = [
           { label: "DayakDaily — Tender begins, 2032 completion target (Jul 2026)", url: "https://dayakdaily.com/sarawak-cancer-centre-targets-2032-completion-as-design-and-build-tender-process-begins/" },
           { label: "Borneo Post — Budget 2027 RM20M Cancer Centre allocation (Oct 2026)", url: "https://www.theborneopost.com/2026/10/12/2027-sarawak-budget-rm20-mln-allocated-for-rm1-5-bln-sarawak-cancer-centre" },
           { label: "DayakDaily — SST Q1 2027; 2032 completion (Oct 2026)", url: "https://dayakdaily.com/rm1-5-bln-sarawak-cancer-centre-targets-2032-completion-with-310-beds/" },
+          { label: "UKAS — Sarawak Government to cover RM500 million for Sarawak Cancer Centre", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/30949" },
+          { label: "The Star — Construction set to begin early 2027 (7 Jul 2026)", url: "https://www.thestar.com.my/news/nation/2026/07/07/construction-of-sarawak-cancer-centre-set-to-begin-early-2027-to-be-completed-in-five-years" },
         ],
       },
       {
@@ -544,7 +571,7 @@ export const SECTORS = [
         milestones: [
           { date: "2026-06-05", text: "RM30 million Phase 1 scope was announced", done: true },
           { date: "2026-07", text: "Project tender is called", done: true },
-          { date: "2026-11", text: "Letter of award is issued", done: false },
+          { date: "TBD", text: "Letter of award is issued", done: false },
           { date: "2028-05", text: "Phase 1 reaches completion", done: false },
         ],
         sources: [
@@ -1165,6 +1192,26 @@ export const SECTORS = [
           { label: "The Malaysian Reserve — Technical and PPAs signed; Indonesia approval pending (Nov 2026)", url: "https://themalaysianreserve.com/2026/11/04/sarawak-singapore-power-link-awaits-indonesias-nod-despite-signed-agreements/" },
         ],
       },
+      {
+        name: "Sarawak Water Supply Grid Programme for Stressed Areas",
+        displayName: "Sarawak Water Supply Grid",
+        status: "In Progress",
+        statusColor: "#d97706",
+        lead: "Sarawak Government",
+        value: "RM4 billion",
+        summary:
+          "A statewide water supply grid programme that links treatment plants and pipelines to bring reliable treated water to stressed urban and rural areas, with a southern segment connecting Kuching, Serian, Samarahan, Sri Aman and Betong. It involves an overall investment of approximately RM4 billion.",
+        milestones: [
+          { date: "2026-06-30", text: "Southern region grid linking Kuching, Serian, Samarahan, Sri Aman and Betong reported taking shape", done: true },
+          { date: "2026-09", text: "RM3.231 billion expended under the programme", done: true },
+          { date: "2026-10-21", text: "Urban water coverage above 99 per cent and rural coverage at 72 per cent reported", done: true },
+          { date: "TBD", text: "Full water supply coverage reached through the water grid and off-grid systems", done: false },
+        ],
+        sources: [
+          { label: "DayakDaily — RM4 billion water grid, over 99% urban and 72% rural coverage (21 Oct 2026)", url: "https://dayakdaily.com/sarawaks-rm4-bln-water-grid-achieves-over-99pct-urban-coverage-72pct-rural/" },
+          { label: "Sarawak Tribune — Southern region water supply grid taking shape (30 Jun 2026)", url: "https://www.sarawaktribune.com/water-supply-grid-taking-shape-in-southern-region/" },
+        ],
+      },
     ],
   },
   {
@@ -1220,6 +1267,8 @@ export const SECTORS = [
         sources: [
           { label: "DayakDaily — RM30M Senari VTMS (Mar 2023)", url: "https://dayakdaily.com/rm30-mln-vessel-monitoring-system-for-senari-port-ready-by-may-rm56-9-mln-vehicle-yard-ahead-of-schedule/" },
           { label: "Borneo Post — Sarawak River VTMS fully operational (Dec 2025)", url: "https://www.theborneopost.com/2025/12/02/lee-sarawak-rivers-board-installs-65-new-navigation-aids-to-boost-safety/" },
+          { label: "Sarawak Tribune — RM30 million Port Senari VTMS investment (24 Mar 2023)", url: "https://www.sarawaktribune.com/rm30-million-invested-in-port-senari-for-navigation-safety-and-efficiency/" },
+          { label: "UKAS — 299 aids to navigation installed statewide as of 31 Aug 2026", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/51238" },
         ],
       },
       {
@@ -1288,6 +1337,9 @@ export const SECTORS = [
           { label: "DayakDaily — RM1.8B valuation confirmed (Feb 2026)", url: "https://dayakdaily.com/rm1-8-bln-bintulu-port-valuation-not-arbitrary-reflects-true-asset-worth-after-detailed-negotiations/" },
           { label: "DayakDaily — Awaiting cabinet endorsement (May 2026)", url: "https://dayakdaily.com/rm1-8-bln-bintulu-port-handover-to-sarawak-awaits-federal-cabinet-endorsement/" },
           { label: "DayakDaily — Bintulu Port officially handed over to Sarawak (Jun 2026)", url: "https://dayakdaily.com/bintulu-port-officially-handed-over-to-sarawak-in-rm1-8-bil-deal/" },
+          { label: "UKAS — Sarawak Government manages Bintulu Port from 1 Sep 2026", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/47506" },
+          { label: "The Star — Official handover ceremony of Bintulu Port to Sarawak (16 Sep 2026)", url: "https://www.thestar.com.my/news/nation/2026/09/16/anwar-abang-johari-witness-official-handover-of-bintulu-port-to-sarawak" },
+          { label: "BERNAMA — Bintulu Port regulatory authority handover (21 Jun 2026)", url: "https://www.bernama.com/en/news.php?id=2571183" },
         ],
       },
       {
@@ -1345,6 +1397,30 @@ export const SECTORS = [
           { label: "The Star - Technology-led port development scope (Jul 2026)", url: "https://www.thestar.com.my/news/nation/2026/07/08/tanjung-embang-deep-sea-port-to-anchor-sarawak039s-transformation-beyond-2030" },
           { label: "UKAS — KLCH physical works expected from 2027; names deep-sea port (May 2026)", url: "https://ukas.sarawak.gov.my/web/subpage/news_view/41089" },
           { label: "DayakDaily — SPA approved Tanjung Embang Special Area Plan covering deep-sea port (Nov 2026)", url: "https://dayakdaily.com/tanjung-embang-the-aerotropolis-that-could-redraw-sarawaks-economic-geography/" },
+        ],
+      },
+      {
+        name: "AirBorneo (formerly MASwings)",
+        displayName: "AirBorneo",
+        status: "In Progress",
+        statusColor: "#d97706",
+        lead: "AirBorneo (Sarawak Government)",
+        value: "Not disclosed",
+        summary:
+          "AirBorneo is Sarawak's state-owned airline, which took over MASwings and began operations on 1 January 2026. It keeps the subsidised rural air services on turboprop aircraft and runs commercial jet services from Kuching to Kuala Lumpur, Singapore and Jakarta.",
+        milestones: [
+          { date: "2025-02-12", text: "Sale and purchase agreement for MASwings signed between Malaysia Aviation Group and the Sarawak Government", done: true },
+          { date: "2026-01-01", text: "Sarawak completes MASwings acquisition and AirBorneo begins operations", done: true },
+          { date: "2026-07-20", text: "Jet service between Kuching and Kuala Lumpur launched", done: true },
+          { date: "2026-11-13", text: "Jet service between Kuching and Jakarta launched", done: true },
+          { date: "TBD", text: "Fleet modernisation with the eight ATR 72-600 aircraft on order", done: false },
+        ],
+        sources: [
+          { label: "The Star — Sarawak completes MASwings acquisition (2 Jan 2026)", url: "https://www.thestar.com.my/business/business-news/2026/01/02/sarawak-complete-acquisition-of-maswings" },
+          { label: "FlightGlobal — AirBorneo commences flights as MASwings transition begins (5 Jan 2026)", url: "https://www.flightglobal.com/asia-pacific/2026/01/start-up-airborneo-commences-flights-as-maswings-transition-begins/" },
+          { label: "Ministry of Transport Sarawak — Transition of MASwings operations to AirBorneo (22 Dec 2025)", url: "https://mot.sarawak.gov.my/web/subpage/news_view/786" },
+          { label: "Malay Mail — AirBorneo 2027 fleet, routes and reliability plans (16 Dec 2026)", url: "https://www.malaymail.com/news/money/2026/12/16/airborneos-next-chapter-new-planes-more-routes-and-fewer-disruptions-in-2027/247347" },
+          { label: "Borneo Post — AirBorneo more than a MASwings rebrand (16 Dec 2026)", url: "https://www.theborneopost.com/2026/12/16/airborneo-more-than-rebranding-of-maswings-says-ceo/" },
         ],
       },
     ],

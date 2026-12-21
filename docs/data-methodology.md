@@ -32,14 +32,14 @@ Additional repository source material:
   and follow-up trigger. `npm run check:content` requires exact parity between active register
   records and active tracker cards.
 - `audit/pcds-audit.json`: prior evidence-quality and trackability audit notes. This file is not rendered by the dashboard and some counts/status labels differ from current `src/trackerData.js`, so it should be treated as methodology context rather than active dashboard data.
-- `docs/source-pdfs/*.pdf`: local PCDS framework and report material, including the main Post COVID-19 Development Strategy PDF, PCDS 2030 final report volumes, AIP economic-sector and enabler volumes, Sarawak Government PCDS 2030 highlights, Facts & Figures 2025, Sarawak innovative initiatives material, and the Sarawak 13th Malaysia Plan 2026-2030 executive summary. These PDFs are not automatically parsed by the app.
+- `docs/source-pdfs/*.pdf`: local PCDS framework and report material, including the main Post COVID-19 Development Strategy PDF, PCDS 2030 final report volumes, AIP economic-sector and enabler volumes, Sarawak Government PCDS 2030 highlights, Facts & Figures 2025, Sarawak innovative initiatives material, and the Sarawak 13th Malaysia Plan 2026-2030 executive summary. The 21 December 2026 review also identified two further official research PDFs for this folder: `Final Main Document_Sarawak 13th Malaysia Plan 2026-2030- FINAL.pdf` and `Facts  Figures 2025 (April 2026 revision).pdf`. Those two files are research references only and must never be cited on live cards. They were not stored on 21 December 2026 because the Premier Department attachment host returned HTTP 403 from the review environment, and the only Wayback captures were truncated at 5 MB. These PDFs are not automatically parsed by the app.
 - `README.md`, `docs/product.md`, `docs/design.md`, and `docs/backlog.md`: project memory and maintenance guidance.
 
 ## Current Data Fields
 
 Global fields:
 
-- `LAST_UPDATED`: one manually maintained ISO date string for the tracker data freshness indicator. Current value: `2026-12-14`.
+- `LAST_UPDATED`: one manually maintained ISO date string for the tracker data freshness indicator. Current value: `2026-12-21`.
 - `SECTORS`: the main data array. It contains PCDS economic sectors, enablers, and a framework overview entry.
 - `ECONOMIC_SECTOR_IDS`: set used by the UI to label rows as `Sector`.
 - `ENABLER_IDS`: set listing the PCDS enabler category ids. It is exported but not currently imported by `src/App.jsx`.
@@ -354,6 +354,9 @@ Weekly milestone audit (7 December 2026):
 Weekly milestone audit (14 December 2026):
 `docs/project-audits/2026-12-14-weekly-milestone.md`. Stage B applied 7 parent-verified accepts plus CSSC evidence enhancement after independent URL reopen. Accepted page-backed updates: KUTS ART guideway testing (10 Dec 2026) and Rembus–Summer Mall trial operations (11 Dec 2026) with commercial service open date revised to 2027-Q2; Green Hydrogen Sumitomo H2ornbill cancellation announcement (8 Dec 2026) with Premier deferred-not-cancelled wording conflict retained in summary; Kota Petra Phase 1 solar land sublease agreement (2 Sep 2026) and shareholder approval (19 Nov 2026); Sarawak Cancer Centre Budget 2027 RM20 million implementation allocation (12 Oct 2026); YSISS Budget 2027 RM38 million for Bintulu and Miri campuses (12 Oct 2026); SCORE MMMLL Package 1 39.93 percent and Package 2 32.56 percent as of September 2026; Bintulu-Samalaju Gas Pipeline Press Metal Bintulu GSA (~9 Dec 2026). CSSC gained a Dec 7 Bintulu TTG readiness source; Q1 2027 ops stay open. Held Conflicts: Limbang Dec versus JKR Q1 2027, NKIA construction window, Miri CCGT value, Kasawari injection year, SSLR Phase 2 year, Selangau value, Pan Borneo WP11 open date, H2ornbill cancel versus Premier deferred wording.
 
+Batches A and B hygiene and card additions (21 December 2026):
+`docs/project-audits/2026-12-21-batches-ab-hygiene-and-additions.md`. Special Needs Community Centre open letter-of-award date moved from `2026-11` to `TBD` after November 2026 lapsed with no confirming award page. Source upgrades added official or stronger webpages for Bintulu Port, Sarawak Cancer Centre and Sarawak River Aids to Navigation, and replaced the Samalaju SME Cluster Wayback URL with the live Borneo Post article. Bintulu Port handover milestone date `2026-06-21` was left unchanged for manual review. Three live cards were added: AirBorneo, Sarawak Water Supply Grid Programme for Stressed Areas, and Lingga-Banting Paddy Granary. `LAST_UPDATED` moved to `2026-12-21`. Held weekly Conflicts were not rewritten.
+
 ## Project Summary Writing Standard
 
 - Write each summary as a concise introduction to what the project is, where it is, its defining scope or capacity, its purpose, and why it matters. Two short sentences are usually enough.
@@ -649,8 +652,8 @@ This map records the earlier source-audit set. The 10 provisional additions reva
 
 The app derives display rows by flattening `SECTORS` into project rows and excluding the overview category:
 
-- Active rendered projects: 55.
-- Stored projects including overview: 56.
+- Active rendered projects: 58.
+- Stored projects including overview: 59.
 - PCDS economic sectors represented in data: 6.
 - PCDS enablers represented in data: 7.
 - Populated economic-sector ids: manufacturing, agriculture, tourism, forestry, mining, social-services.
@@ -658,10 +661,10 @@ The app derives display rows by flattening `SECTORS` into project rows and exclu
 
 Current active dashboard status counts from `src/trackerData.js`:
 
-- `In Progress`: 37.
+- `In Progress`: 39.
 - `Awaiting Decision`: 0.
 - `Planning`: 9.
-- `Operational`: 5.
+- `Operational`: 6.
 - `Designated`: 4.
 - `Enacted`: 0.
 
@@ -673,11 +676,11 @@ The UI groups detailed statuses into public filter labels:
 
 Current public display counts:
 
-- Tracked projects: 55.
+- Tracked projects: 58.
 - Planning: 9.
-- Ongoing: 37.
-- Completed: 9.
-- Milestones: 181 completed out of 266 active-project milestones.
+- Ongoing: 39.
+- Completed: 10.
+- Milestones: 250 completed out of 353 active-project milestones.
 
 Milestone completion is calculated from each milestone's manual `done` boolean:
 

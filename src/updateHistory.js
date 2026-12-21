@@ -3,6 +3,33 @@ import { localizeSectors } from "./localization.js";
 
 const updateDefinitions = [
   {
+    date: "2026-12-21",
+    projectName: "AirBorneo (formerly MASwings)",
+    description: {
+      en: "AirBorneo was added as a live card after its 1 January 2026 takeover of MASwings, Kuching–Kuala Lumpur, Singapore and Jakarta jet launches, and planned 2027 fleet modernisation with eight ATR 72-600 aircraft.",
+      ms: "AirBorneo ditambah sebagai kad langsung selepas pengambilalihan MASwings pada 1 Januari 2026, pelancaran jet Kuching–Kuala Lumpur, Singapura dan Jakarta, serta pemodenan armada 2027 yang dirancang dengan lapan pesawat ATR 72-600.",
+    },
+    sourceUrl: "https://www.theborneopost.com/2026/12/16/airborneo-more-than-rebranding-of-maswings-says-ceo/",
+  },
+  {
+    date: "2026-12-21",
+    projectName: "Sarawak Water Supply Grid Programme for Stressed Areas",
+    description: {
+      en: "The Sarawak Water Supply Grid Programme for Stressed Areas was added as a live card, with approximately RM4 billion overall investment, more than 99 percent urban and 72 percent rural coverage, and RM3.231 billion spent by September 2026.",
+      ms: "Program Grid Bekalan Air Sarawak untuk Kawasan Tertekan ditambah sebagai kad langsung, dengan pelaburan keseluruhan kira-kira RM4 bilion, liputan bandar melebihi 99 peratus dan luar bandar 72 peratus, serta RM3.231 bilion dibelanjakan menjelang September 2026.",
+    },
+    sourceUrl: "https://dayakdaily.com/sarawaks-rm4-bln-water-grid-achieves-over-99pct-urban-coverage-72pct-rural/",
+  },
+  {
+    date: "2026-12-21",
+    projectName: "Lingga-Banting Paddy Granary Irrigation and Drainage Infrastructure Development Project",
+    description: {
+      en: "Lingga-Banting Paddy Granary was added as a live card. The 12.7 km farm road was 70.73 percent complete when the original contract was terminated, a new consultant is due in early 2027, and construction is expected to resume in 2028.",
+      ms: "Jelapang Padi Lingga-Banting ditambah sebagai kad langsung. Jalan ladang 12.7 km telah siap 70.73 peratus apabila kontrak asal ditamatkan, perunding baharu dijangka pada awal 2027, dan pembinaan dijangka disambung semula pada 2028.",
+    },
+    sourceUrl: "https://www.sarawaktribune.com/lingga-banting-paddy-project-construction-to-resume-in-2028/",
+  },
+  {
     date: "2026-12-14",
     projectName: "KUTS — Kuching Urban Transportation System",
     description: {

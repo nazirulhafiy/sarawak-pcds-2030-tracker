@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-09-01",
+  "reviewedOn": "2026-12-21",
   "scope": {
-    "auditedCardCount": 57,
-    "expectedActiveCount": 55,
+    "auditedCardCount": 60,
+    "expectedActiveCount": 58,
     "expectedMonitoredCount": 2,
     "expectedManualComponentApprovalCount": 3
   },
@@ -251,9 +251,9 @@
       "identityChecked": true, "scopeResolved": true, "liveEvidencePresent": true,
       "liveEvidenceUrl": "https://tsggroup.my/2024/10/09/sarawaks-futuredata-welcomes-1st-offtaker-a-17mw-data-center/",
       "manualApproval": null,
-      "evidenceGap": "No authoritative source reviewed on 2026-09-01 names the exact FutureData project as part of PCDS 2030 or an approved PCDS delivery programme. Opened InvestSarawak wording still cites the Digital Economy Blueprint 2030.",
-      "lastReviewed": "2026-09-01",
-      "followUp": "Re-review by 2026-12-15, or sooner if a PCDS, 13MP, Sarawak Government, InvestSarawak or delivery-owner publication explicitly connects the exact project to PCDS 2030, or if TSG or InvestSarawak publishes construction, cancellation, or replacement-partner status after the reported 2025 Cyclect exit."
+      "evidenceGap": "No authoritative source reviewed on 2026-12-21 names the exact FutureData project as part of PCDS 2030 or an approved PCDS delivery programme. Opened InvestSarawak wording still cites the Digital Economy Blueprint 2030. The Sarawak 13th Malaysia Plan 2026-2030 Main Report research extract does not mention FutureData.",
+      "lastReviewed": "2026-12-21",
+      "followUp": "Re-review by 2027-03-31, or sooner if a PCDS, 13MP, Sarawak Government, InvestSarawak or delivery-owner publication explicitly connects the exact project to PCDS 2030, or if TSG or InvestSarawak publishes construction, cancellation, or replacement-partner status after the reported 2025 Cyclect exit."
     },
     {
       "canonicalName": "CHITOSE Carbon Capture Central Sarawak",
@@ -555,6 +555,33 @@
       "liveEvidenceUrl": "https://ukas.sarawak.gov.my/web/subpage/news_view/37208",
       "manualApproval": { "approvedOn": "2026-08-17", "rationale": "Retain the exact agrovoltaic project as a public, trackable component of the official Baram renewable-energy zone." },
       "evidenceGap": null, "lastReviewed": "2026-08-17", "followUp": null
+    },
+    {
+      "canonicalName": "Lingga-Banting Paddy Granary Irrigation and Drainage Infrastructure Development Project",
+      "categoryId": "agriculture",
+      "disposition": "active", "reviewClass": "standard", "trackedUnit": "phase_or_package",
+      "inclusion": { "decision": "included", "tier": "direct", "basis": [{ "source": "highlights", "locator": "PDF printed p.29", "relationship": "Named PCDS irrigation and drainage infrastructure project at Lingga-Banting, Sri Aman" }] },
+      "identityChecked": true, "scopeResolved": true, "liveEvidencePresent": true,
+      "liveEvidenceUrl": "https://www.sarawaktribune.com/lingga-banting-paddy-project-construction-to-resume-in-2028/",
+      "manualApproval": null, "evidenceGap": null, "lastReviewed": "2026-12-21", "followUp": null
+    },
+    {
+      "canonicalName": "Sarawak Water Supply Grid Programme for Stressed Areas",
+      "categoryId": "utilities",
+      "disposition": "active", "reviewClass": "standard", "trackedUnit": "programme",
+      "inclusion": { "decision": "included", "tier": "direct", "basis": [{ "source": "highlights", "locator": "PDF printed pp.109-110", "relationship": "Named PCDS water-supply grid programme for stressed areas" }] },
+      "identityChecked": true, "scopeResolved": true, "liveEvidencePresent": true,
+      "liveEvidenceUrl": "https://dayakdaily.com/sarawaks-rm4-bln-water-grid-achieves-over-99pct-urban-coverage-72pct-rural/",
+      "manualApproval": null, "evidenceGap": null, "lastReviewed": "2026-12-21", "followUp": null
+    },
+    {
+      "canonicalName": "AirBorneo (formerly MASwings)",
+      "categoryId": "transport",
+      "disposition": "active", "reviewClass": "standard", "trackedUnit": "programme",
+      "inclusion": { "decision": "included", "tier": "official_linked", "basis": [{ "source": "13mp", "locator": "Executive summary foreword; 13MP Main Report research extract also names AirBorneo", "relationship": "Named 13MP delivery project for Sarawak air connectivity aligned with PCDS" }] },
+      "identityChecked": true, "scopeResolved": true, "liveEvidencePresent": true,
+      "liveEvidenceUrl": "https://www.thestar.com.my/business/business-news/2026/01/02/sarawak-complete-acquisition-of-maswings",
+      "manualApproval": null, "evidenceGap": null, "lastReviewed": "2026-12-21", "followUp": null
     }
   ]
 }
