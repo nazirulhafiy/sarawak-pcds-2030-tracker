@@ -8,7 +8,7 @@ This file lists outstanding work only. Completed behavior belongs in `docs/produ
 `docs/design.md`, the data methodology, and Git history rather than remaining mixed into the
 active backlog.
 
-Last reconciled with the current `preview` implementation on 2 September 2026.
+Last reconciled with the current `preview` implementation on 21 December 2026.
 Section 2 was re-reviewed on 1 September 2026. Dated record:
 [13MP / zone candidate pool re-review](project-audits/2026-09-01-13mp-zone-candidate-pool.md).
 On 2 September 2026, four discarded Notion polish cards were removed from this backlog:
@@ -45,8 +45,9 @@ content, lint, Preview build, Production build, and human Preview-review gates.
 - Inclusion gate: A new card needs a unique `audit/project-inclusion.json` record, an accepted
   `direct`, `official_linked`, or manually approved `component` tier, and a passing
   `npm run check:content`. Keep unresolved candidates monitored.
-- Suggested first task: Audit Sarawak Digital Bank, AirBorneo, Digital Community Centre, Digital
-  Village Accelerator, SARES, and the Sarawak Water Supply Grid / SAWAS. PFA Samarakan in Bintulu
+- Suggested first task: Audit Sarawak Digital Bank, Digital Community Centre, Digital
+  Village Accelerator, and SARES. AirBorneo, the Sarawak Water Supply Grid, and Lingga-Banting
+  Paddy Granary were added as live cards on 21 December 2026. PFA Samarakan in Bintulu
   joins the pool with no online work done yet. Reopen Virtual Pipeline or the Senari quay cranes only
   if their 17 August triggers fire.
 - Carried-forward evidence gaps from the two new cards are recorded in the
@@ -72,11 +73,18 @@ Prior `Do not add` decisions remain dated evidence holds, not permanent classifi
   or place the exact UKAS unit on a PCDS list. Next follow-up 2027-01-15, or sooner if MYSED,
   UKAS, Treasury, or a 13MP implementation page makes that identity link or publishes a tender,
   allocation, or construction start.
-- FutureData — Kuching Data Centre Park: Keep `monitored_unconfirmed`. Prior review 17 August
+- FutureData — Kuching Data Centre Park: Keep `monitored_unconfirmed`. Reviewed 21 December
   2026. Evidence gap unchanged: opened InvestSarawak wording still cites the Digital Economy
-  Blueprint 2030, not PCDS 2030. Next follow-up 2026-12-15, or sooner if a PCDS/13MP/InvestSarawak/TSG
+  Blueprint 2030, not PCDS 2030, and the 13MP Main Report research extract does not mention
+  FutureData. Next follow-up 2027-03-31, or sooner if a PCDS/13MP/InvestSarawak/TSG
   page names the exact park as PCDS 2030 or publishes construction, cancellation, or
   replacement-partner status.
+- AirBorneo (formerly MASwings): Added as a live `In Progress` card on 21 December 2026.
+- Sarawak Water Supply Grid Programme for Stressed Areas: Added as a live `In Progress` card on
+  21 December 2026. Lead remains `Sarawak Government` pending explicit delivery-body confirmation.
+- Lingga-Banting Paddy Granary Irrigation and Drainage Infrastructure Development Project: Added
+  as a live `In Progress` card on 21 December 2026. Lead remains `Sarawak Government` pending
+  explicit delivery-body confirmation.
 - Sarawak Artificial Intelligence Centre (SAIC): Added as a live `In Progress` card on 1 September
   2026. Remaining watch: publication of the Sarawak AI Blueprint. Do not mix SAINS Sovereign AI or
   the wider RM33 million digital package.
@@ -91,25 +99,24 @@ Prior `Do not add` decisions remain dated evidence holds, not permanent classifi
   only if the zone is gazetted, a zone-level authority is named, or a second distinct project
   beyond agrovoltaic is publicly trackable. Do not add Long Bedian hybrid as a zone milestone.
 - Suggested first task: Watch the remaining HPC and FutureData triggers, plus the open milestones
-  on the three new cards.
+  on SAIC, Sarawak Climate Change Centre, Kuching Low-Carbon Hub, AirBorneo, the Sarawak Water
+  Supply Grid, and Lingga-Banting Paddy Granary.
 
 ### Watch four live cards only when their next public trigger appears
 
-2 September 2026 monitor-trigger re-review. No dashboard field changed. Recheck only when
+21 December 2026 reconciliation against the current live cards. Recheck only when
 the named event is publicly confirmed, or a later official date replaces the current target.
 
-- Sarawak Infectious Disease Centre: Oct 2026 Samarahan campus completion remains open.
-  Opened owner and news pages still say construction or “nearing completion”. Recheck on
-  formal campus completion, commissioning, or a revised completion date.
-- One-Stop Early Intervention Centre (OSEIC) Miri: 2027 operations date remains the latest
-  opened ministerial statement. Recheck on a confirmed opening or a newer official date.
-- Community Social Support Centre (CSSC) Network: Bintulu operations remain `TBD`. The
-  26 August 2026 key-handover synthesis is rejected again; cited pages were older TTG or
-  Sibu stories. Recheck on a Bintulu opening, launch, or operator handover.
-- KUTS — Kuching Urban Transportation System: Q4 2026 ART pilot remains open. 28 August
-  2026 Sungai Kuap last-girder reports confirm continuing construction and the same
-  year-end target; they are not a pilot start. Recheck on confirmed ART pilot service or
-  a revised schedule.
+- Sarawak Infectious Disease Centre: next open milestone is the 2027-Q3 Samarahan campus
+  official launch. Recheck on formal launch, commissioning, or a revised launch date.
+- One-Stop Early Intervention Centre (OSEIC) Miri: card is `Operational` after the
+  24 November 2026 soft opening. No further operations-date watch remains unless a later
+  official page revises the opening record.
+- Community Social Support Centre (CSSC) Network: Bintulu operations remain open at
+  `2027-Q1`. Recheck on a Bintulu opening, launch, or operator handover.
+- KUTS — Kuching Urban Transportation System: ART guideway testing and Rembus–Summer Mall
+  trial operations are done. Next open operational milestone is ART commercial service in
+  `2027-Q2`. Recheck on confirmed commercial service or a revised schedule.
 
 ### Retain the legacy tracker redirect until its scheduled review
 
